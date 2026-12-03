@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-03 17:19:34 (UTC+8)",
+    "generated_at": "2026-12-03 18:13:41 (UTC+8)",
     "version": "1.2.0",
     "market_status": {
       "latest_tw_date": "2026-12-03",
@@ -8,35 +8,35 @@
       "is_fully_synchronized": true
     },
     "market_concentration": {
-      "total_turnover_yi": 9650.4,
-      "top10_share_pct": 30.1,
+      "total_turnover_yi": 12040.7,
+      "top10_share_pct": 29.8,
       "top20_share_pct": 44.2,
       "status": "資金健康輪動",
-      "summary": "前 10 大個股占全市場成交額 30.1%，權值與中小型題材股資金分布均衡",
+      "summary": "前 10 大個股占全市場成交額 29.8%，權值與中小型題材股資金分布均衡",
       "top_stocks": [
         {
           "rank": 1,
           "code": "2330",
           "name": "台積電",
-          "close": 2315.0,
-          "turnover_yi": 580.85,
-          "share_pct": 6.02
+          "close": 2310.0,
+          "turnover_yi": 698.52,
+          "share_pct": 5.8
         },
         {
           "rank": 2,
           "code": "2454",
           "name": "聯發科",
-          "close": 3995.0,
-          "turnover_yi": 354.57,
-          "share_pct": 3.67
+          "close": 3925.0,
+          "turnover_yi": 544.28,
+          "share_pct": 4.52
         },
         {
           "rank": 3,
           "code": "3037",
           "name": "欣興",
-          "close": 826.0,
-          "turnover_yi": 327.85,
-          "share_pct": 3.4
+          "close": 759.0,
+          "turnover_yi": 440.27,
+          "share_pct": 3.66
         },
         {
           "rank": 4,
@@ -44,50 +44,50 @@
           "name": "穩懋",
           "close": 612.0,
           "turnover_yi": 315.4,
-          "share_pct": 3.27
+          "share_pct": 2.62
         },
         {
           "rank": 5,
-          "code": "2383",
-          "name": "台光電",
-          "close": 4595.0,
-          "turnover_yi": 262.12,
-          "share_pct": 2.72
+          "code": "3443",
+          "name": "創意",
+          "close": 6380.0,
+          "turnover_yi": 312.93,
+          "share_pct": 2.6
         },
         {
           "rank": 6,
-          "code": "2308",
-          "name": "台達電",
-          "close": 1235.0,
-          "turnover_yi": 256.83,
-          "share_pct": 2.66
+          "code": "2383",
+          "name": "台光電",
+          "close": 4180.0,
+          "turnover_yi": 301.42,
+          "share_pct": 2.5
         },
         {
           "rank": 7,
-          "code": "1303",
-          "name": "南亞",
-          "close": 274.5,
-          "turnover_yi": 243.8,
-          "share_pct": 2.53
+          "code": "6213",
+          "name": "聯茂",
+          "close": 516.0,
+          "turnover_yi": 272.22,
+          "share_pct": 2.26
         },
         {
           "rank": 8,
-          "code": "3189",
-          "name": "景碩",
-          "close": 620.0,
-          "turnover_yi": 196.81,
-          "share_pct": 2.04
+          "code": "2313",
+          "name": "華通",
+          "close": 226.0,
+          "turnover_yi": 262.09,
+          "share_pct": 2.18
         }
       ]
     },
     "premarket_briefing": {
       "briefing_date": "2026-12-03",
-      "generated_at": "2026-12-03 17:19",
+      "generated_at": "2026-12-03 18:13",
       "wind_status": "保守觀望・留意支撐",
       "wind_color": "amber",
       "avg_semi_change_pct": -2.21,
       "opening_strategy": "隔夜美股半導體回檔修正 (TSM -2.04% / 費半 -2.55%)，台股早盤易受壓測試支撐。早盤前 30 分鐘先觀望不急接刀，靜待回測『建議買進價』不破再分批低接，破防守價嚴格停損。",
-      "market_concentration_note": "前 10 大個股占全市場成交額 30.1%，權值與中小型題材股資金分布均衡",
+      "market_concentration_note": "前 10 大個股占全市場成交額 29.8%，權值與中小型題材股資金分布均衡",
       "us_drivers": [
         {
           "ticker": "TSM",
@@ -142,6 +142,20 @@
       ],
       "actionable_watchlist": [
         {
+          "ticker": "00757.TW",
+          "name": "統一FANG+",
+          "close": 130.95,
+          "change_pct": 0.0,
+          "verdict": "拉回低接",
+          "alert_tag": "已進入買點區間",
+          "buy_price": 130.13,
+          "take_profit_price": 149.65,
+          "stop_loss_price": 121.6,
+          "dist_to_buy_pct": 0.63,
+          "score": 2.0,
+          "turnover_rank": 285
+        },
+        {
           "ticker": "00687B.TW",
           "name": "國泰20年美債",
           "close": 27.4,
@@ -153,7 +167,7 @@
           "stop_loss_price": 26.42,
           "dist_to_buy_pct": 1.14,
           "score": 2.0,
-          "turnover_rank": 428
+          "turnover_rank": 453
         },
         {
           "ticker": "00679B.TW",
@@ -167,69 +181,55 @@
           "stop_loss_price": 25.15,
           "dist_to_buy_pct": 1.16,
           "score": 2.0,
-          "turnover_rank": 344
+          "turnover_rank": 368
         },
         {
-          "ticker": "00757.TW",
-          "name": "統一FANG+",
-          "close": 132.0,
-          "change_pct": 0.8,
+          "ticker": "6669.TW",
+          "name": "緯穎",
+          "close": 1555.0,
+          "change_pct": 0.0,
           "verdict": "拉回低接",
           "alert_tag": "已進入買點區間",
-          "buy_price": 130.19,
-          "take_profit_price": 152.8,
-          "stop_loss_price": 121.6,
-          "dist_to_buy_pct": 1.39,
-          "score": 2.0,
-          "turnover_rank": 284
-        },
-        {
-          "ticker": "3034.TW",
-          "name": "聯詠",
-          "close": 456.0,
-          "change_pct": 0.33,
-          "verdict": "拉回低接",
-          "alert_tag": "已進入買點區間",
-          "buy_price": 454.73,
-          "take_profit_price": 556.0,
-          "stop_loss_price": 406.0,
-          "dist_to_buy_pct": 0.28,
+          "buy_price": 1550.0,
+          "take_profit_price": 2115.0,
+          "stop_loss_price": 1275.0,
+          "dist_to_buy_pct": 0.32,
           "score": 1.0,
-          "turnover_rank": 167
+          "turnover_rank": 33
         },
         {
-          "ticker": "00929.TW",
-          "name": "復華台灣科技優息",
-          "close": 23.86,
-          "change_pct": 2.1,
+          "ticker": "2308.TW",
+          "name": "台達電",
+          "close": 1125.0,
+          "change_pct": 0.0,
           "verdict": "拉回低接",
           "alert_tag": "已進入買點區間",
-          "buy_price": 23.73,
-          "take_profit_price": 29.72,
-          "stop_loss_price": 20.93,
-          "dist_to_buy_pct": 0.55,
+          "buy_price": 1117.75,
+          "take_profit_price": 1647.0,
+          "stop_loss_price": 864.0,
+          "dist_to_buy_pct": 0.65,
           "score": 1.0,
-          "turnover_rank": 227
+          "turnover_rank": 14
         },
         {
-          "ticker": "2382.TW",
-          "name": "廣達",
-          "close": 278.0,
-          "change_pct": 1.65,
+          "ticker": "2615.TW",
+          "name": "萬海",
+          "close": 105.0,
+          "change_pct": 0.0,
           "verdict": "拉回低接",
           "alert_tag": "已進入買點區間",
-          "buy_price": 275.5,
-          "take_profit_price": 339.0,
-          "stop_loss_price": 247.5,
-          "dist_to_buy_pct": 0.91,
+          "buy_price": 103.88,
+          "take_profit_price": 132.2,
+          "stop_loss_price": 91.4,
+          "dist_to_buy_pct": 1.08,
           "score": 1.0,
-          "turnover_rank": 99
+          "turnover_rank": 126
         }
       ]
     },
     "us_premarket_briefing": {
       "briefing_date": "2026-12-03",
-      "generated_at": "2026-12-03 17:19",
+      "generated_at": "2026-12-03 18:13",
       "wind_status": "回檔保守・靜待支撐",
       "wind_color": "amber",
       "avg_us_change_pct": -1.03,
@@ -390,7 +390,7 @@
     },
     "us_postmarket_summary": {
       "summary_date": "2026-12-03",
-      "generated_at": "2026-12-03 17:19",
+      "generated_at": "2026-12-03 18:13",
       "verdict": "高檔避險釋放・科技承壓回檔",
       "color": "rose",
       "summary_text": "主要指數終場拉回整理 (SPY -0.03% / QQQ -0.56%)，高估值權值出現獲利了結賣壓，短線資金轉向防禦型板塊。",
@@ -698,54 +698,54 @@
       "type": "stock",
       "market": "TW",
       "date": "2026-12-03",
-      "close": 2315.0,
+      "close": 2310.0,
       "prev_close": 2310.0,
-      "change": 5.0,
-      "change_pct": 0.22,
-      "volume": 25137280.0,
-      "vol_ratio": 0.6,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "volume": 30189343.0,
+      "vol_ratio": 0.73,
       "pe_ratio": 23.51,
       "dividend_yield": 0.95,
       "pb_ratio": 8.56,
-      "ma5": 2273.0,
-      "ma10": 2192.0,
-      "ma20": 2216.0,
-      "ma60": 2365.17,
+      "ma5": 2272.0,
+      "ma10": 2191.5,
+      "ma20": 2215.75,
+      "ma60": 2365.08,
       "support_20": 1970.0,
       "resistance_20": 2395.0,
-      "kd_k": 82.1,
-      "kd_d": 70.1,
-      "rsi": 47.9,
-      "macd_dif": -20.68,
-      "macd_signal": -47.38,
-      "macd_osc": 26.71,
+      "kd_k": 81.7,
+      "kd_d": 69.9,
+      "rsi": 47.6,
+      "macd_dif": -21.08,
+      "macd_signal": -47.46,
+      "macd_osc": 26.39,
       "institutional_flows": {
         "market": "TW",
-        "foreign_net_lots": 2413,
-        "trust_net_lots": 2262,
-        "dealer_net_lots": 1257,
-        "total_net_lots": 5932,
-        "major_ratio_pct": 65.3,
-        "trend": "偏多",
-        "flow_summary": "外資與投信偏多買超，籌碼集中度提升，主力資金進駐護盤。"
+        "foreign_net_lots": -3085,
+        "trust_net_lots": -1811,
+        "dealer_net_lots": -1208,
+        "total_net_lots": -6104,
+        "major_ratio_pct": 65.0,
+        "trend": "中性",
+        "flow_summary": "三大法人多空互見，主力動向中性平衡，呈現震盪換手。"
       },
       "turnover_info": {
-        "turnover_yi": 580.85,
+        "turnover_yi": 698.52,
         "rank": 1,
-        "share_pct": 6.02
+        "share_pct": 5.8
       },
       "action_plan": {
         "verdict": "拉回低接",
         "verdict_color": "indigo",
         "can_buy": true,
         "buy_status": "等拉回低接",
-        "buy_price": 2216.0,
+        "buy_price": 2215.75,
         "breakout_buy_price": 2395.0,
-        "buy_note": "回測 2216.00 元附近買進",
+        "buy_note": "回測 2215.75 元附近買進",
         "sell_status": "守穩防守價續抱",
-        "take_profit_price": 3005.0,
+        "take_profit_price": 2990.0,
         "stop_loss_price": 1970.0,
-        "sell_note": "漲至 3005.00 元停利 / 跌破 1970.00 元停損"
+        "sell_note": "漲至 2990.00 元停利 / 跌破 1970.00 元停損"
       },
       "signals": [],
       "score": 1.0,
@@ -755,10 +755,10 @@
       "beginner_tip": "目前處於波段震盪盤整區間。高檔壓力位在 2395.00元，低檔支撐在 1970.00元。",
       "trade_levels": {
         "breakout_entry": 2395.0,
-        "pullback_entry": 2216.0,
+        "pullback_entry": 2215.75,
         "stop_loss": 1970.0,
-        "take_profit": 3005.0,
-        "upside_pct": 29.8
+        "take_profit": 2990.0,
+        "upside_pct": 29.4
       },
       "history_kline": [
         {
@@ -1530,16 +1530,16 @@
         },
         {
           "time": "2026-12-03",
-          "open": 2300.0,
-          "high": 2330.0,
+          "open": 2340.0,
+          "high": 2350.0,
           "low": 2280.0,
-          "close": 2315.0,
-          "volume": 25137280.0,
-          "ma20": 2216.0,
-          "ma60": 2365.17,
-          "macd_dif": -20.68,
-          "macd_signal": -47.38,
-          "macd_osc": 26.71
+          "close": 2310.0,
+          "volume": 30189343.0,
+          "ma20": 2215.75,
+          "ma60": 2365.08,
+          "macd_dif": -21.08,
+          "macd_signal": -47.46,
+          "macd_osc": 26.39
         }
       ],
       "signal_evaluation": {
@@ -1655,7 +1655,7 @@
             "resolved_date": null,
             "resolved_price": null,
             "holding_bars": 3,
-            "return_pct": 1.54
+            "return_pct": 1.32
           }
         ]
       }
@@ -1666,54 +1666,54 @@
       "type": "stock",
       "market": "TW",
       "date": "2026-12-03",
-      "close": 3995.0,
+      "close": 3925.0,
       "prev_close": 3925.0,
-      "change": 70.0,
-      "change_pct": 1.78,
-      "volume": 8919674.0,
-      "vol_ratio": 0.72,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "volume": 13351946.0,
+      "vol_ratio": 1.07,
       "pe_ratio": 63.13,
       "dividend_yield": 1.36,
       "pb_ratio": 13.47,
-      "ma5": 3951.0,
-      "ma10": 3819.0,
-      "ma20": 3819.5,
-      "ma60": 4268.0,
+      "ma5": 3937.0,
+      "ma10": 3812.0,
+      "ma20": 3816.0,
+      "ma60": 4266.83,
       "support_20": 3115.0,
       "resistance_20": 4300.0,
-      "kd_k": 68.1,
-      "kd_d": 63.8,
-      "rsi": 47.9,
-      "macd_dif": -36.21,
-      "macd_signal": -92.15,
-      "macd_osc": 55.95,
+      "kd_k": 65.6,
+      "kd_d": 63.0,
+      "rsi": 46.7,
+      "macd_dif": -41.79,
+      "macd_signal": -93.27,
+      "macd_osc": 51.48,
       "institutional_flows": {
         "market": "TW",
-        "foreign_net_lots": 1028,
-        "trust_net_lots": 803,
-        "dealer_net_lots": 446,
-        "total_net_lots": 2277,
-        "major_ratio_pct": 67.7,
-        "trend": "偏多",
-        "flow_summary": "外資與投信偏多買超，籌碼集中度提升，主力資金進駐護盤。"
+        "foreign_net_lots": -2000,
+        "trust_net_lots": -801,
+        "dealer_net_lots": -534,
+        "total_net_lots": -3335,
+        "major_ratio_pct": 65.0,
+        "trend": "中性",
+        "flow_summary": "三大法人多空互見，主力動向中性平衡，呈現震盪換手。"
       },
       "turnover_info": {
-        "turnover_yi": 354.57,
+        "turnover_yi": 544.28,
         "rank": 2,
-        "share_pct": 3.67
+        "share_pct": 4.52
       },
       "action_plan": {
         "verdict": "拉回低接",
         "verdict_color": "indigo",
         "can_buy": true,
         "buy_status": "等拉回低接",
-        "buy_price": 3819.5,
+        "buy_price": 3816.0,
         "breakout_buy_price": 4300.0,
-        "buy_note": "回測 3819.50 元附近買進",
+        "buy_note": "回測 3816.00 元附近買進",
         "sell_status": "守穩防守價續抱",
-        "take_profit_price": 5755.0,
+        "take_profit_price": 5545.0,
         "stop_loss_price": 3115.0,
-        "sell_note": "漲至 5755.00 元停利 / 跌破 3115.00 元停損"
+        "sell_note": "漲至 5545.00 元停利 / 跌破 3115.00 元停損"
       },
       "signals": [],
       "score": 1.0,
@@ -1723,10 +1723,10 @@
       "beginner_tip": "目前處於波段震盪盤整區間。高檔壓力位在 4300.00元，低檔支撐在 3115.00元。",
       "trade_levels": {
         "breakout_entry": 4300.0,
-        "pullback_entry": 3819.5,
+        "pullback_entry": 3816.0,
         "stop_loss": 3115.0,
-        "take_profit": 5755.0,
-        "upside_pct": 44.1
+        "take_profit": 5545.0,
+        "upside_pct": 41.3
       },
       "history_kline": [
         {
@@ -2498,16 +2498,16 @@
         },
         {
           "time": "2026-12-03",
-          "open": 3910.0,
-          "high": 4045.0,
+          "open": 4300.0,
+          "high": 4300.0,
           "low": 3890.0,
-          "close": 3995.0,
-          "volume": 8919674.0,
-          "ma20": 3819.5,
-          "ma60": 4268.0,
-          "macd_dif": -36.21,
-          "macd_signal": -92.15,
-          "macd_osc": 55.95
+          "close": 3925.0,
+          "volume": 13351946.0,
+          "ma20": 3816.0,
+          "ma60": 4266.83,
+          "macd_dif": -41.79,
+          "macd_signal": -93.27,
+          "macd_osc": 51.48
         }
       ],
       "signal_evaluation": {
@@ -2623,7 +2623,7 @@
             "resolved_date": null,
             "resolved_price": null,
             "holding_bars": 3,
-            "return_pct": 0.0
+            "return_pct": -1.75
           }
         ]
       }
@@ -2634,67 +2634,67 @@
       "type": "stock",
       "market": "TW",
       "date": "2026-12-03",
-      "close": 228.0,
+      "close": 224.0,
       "prev_close": 224.0,
-      "change": 4.0,
-      "change_pct": 1.79,
-      "volume": 25685567.0,
-      "vol_ratio": 0.59,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "volume": 32583224.0,
+      "vol_ratio": 0.75,
       "pe_ratio": 13.55,
       "dividend_yield": 3.2,
       "pb_ratio": 1.59,
-      "ma5": 225.0,
-      "ma10": 219.05,
-      "ma20": 224.88,
-      "ma60": 240.39,
+      "ma5": 224.2,
+      "ma10": 218.65,
+      "ma20": 224.68,
+      "ma60": 240.32,
       "support_20": 204.0,
       "resistance_20": 247.5,
-      "kd_k": 71.2,
-      "kd_d": 61.0,
-      "rsi": 44.0,
-      "macd_dif": -4.58,
-      "macd_signal": -6.18,
-      "macd_osc": 1.6,
+      "kd_k": 66.9,
+      "kd_d": 59.5,
+      "rsi": 41.9,
+      "macd_dif": -4.9,
+      "macd_signal": -6.24,
+      "macd_osc": 1.34,
       "institutional_flows": {
         "market": "TW",
-        "foreign_net_lots": 2425,
-        "trust_net_lots": 2312,
-        "dealer_net_lots": 1284,
-        "total_net_lots": 6021,
-        "major_ratio_pct": 67.7,
-        "trend": "偏多",
-        "flow_summary": "外資與投信偏多買超，籌碼集中度提升，主力資金進駐護盤。"
+        "foreign_net_lots": -3421,
+        "trust_net_lots": -1955,
+        "dealer_net_lots": -1303,
+        "total_net_lots": -6679,
+        "major_ratio_pct": 65.0,
+        "trend": "偏空",
+        "flow_summary": "三大法人短線小幅調節，籌碼回檔沉澱，留意均線防守。"
       },
       "turnover_info": {
-        "turnover_yi": 58.17,
-        "rank": 40,
-        "share_pct": 0.6
+        "turnover_yi": 74.05,
+        "rank": 42,
+        "share_pct": 0.62
       },
       "action_plan": {
-        "verdict": "拉回低接",
-        "verdict_color": "indigo",
-        "can_buy": true,
-        "buy_status": "等拉回低接",
-        "buy_price": 224.88,
+        "verdict": "空手觀望",
+        "verdict_color": "slate",
+        "can_buy": false,
+        "buy_status": "暫時觀望",
+        "buy_price": 219.52,
         "breakout_buy_price": 247.5,
-        "buy_note": "回測 224.88 元附近買進",
-        "sell_status": "守穩防守價續抱",
-        "take_profit_price": 276.0,
+        "buy_note": "待重新站穩月線 224.68 元再進場",
+        "sell_status": "跌破 204.00 元停損出場",
+        "take_profit_price": 264.0,
         "stop_loss_price": 204.0,
-        "sell_note": "漲至 276.00 元停利 / 跌破 204.00 元停損"
+        "sell_note": "漲至 264.00 元停利 / 跌破 204.00 元停損"
       },
       "signals": [],
       "score": 1.0,
       "conf_stars": "⭐⭐",
       "conf_text": "觀望整理",
       "recommendation_reason": "技術指標平穩，處於常態波動區間",
-      "beginner_tip": "目前處於波段震盪盤整區間。高檔壓力位在 247.50元，低檔支撐在 204.00元。",
+      "beginner_tip": "短線跌破月線整理中。建議先以觀望為主，靜待股價重新站上 224.68 元或打出支撐再考慮進場。",
       "trade_levels": {
         "breakout_entry": 247.5,
-        "pullback_entry": 224.88,
+        "pullback_entry": 219.52,
         "stop_loss": 204.0,
-        "take_profit": 276.0,
-        "upside_pct": 21.1
+        "take_profit": 264.0,
+        "upside_pct": 17.9
       },
       "history_kline": [
         {
@@ -3466,29 +3466,42 @@
         },
         {
           "time": "2026-12-03",
-          "open": 223.0,
-          "high": 229.0,
+          "open": 230.0,
+          "high": 235.0,
           "low": 223.0,
-          "close": 228.0,
-          "volume": 25685567.0,
-          "ma20": 224.88,
-          "ma60": 240.39,
-          "macd_dif": -4.58,
-          "macd_signal": -6.18,
-          "macd_osc": 1.6
+          "close": 224.0,
+          "volume": 32583224.0,
+          "ma20": 224.68,
+          "ma60": 240.32,
+          "macd_dif": -4.9,
+          "macd_signal": -6.24,
+          "macd_osc": 1.34
         }
       ],
       "signal_evaluation": {
         "trade_win_rate": 35.7,
         "trade_wins": 5,
         "trade_losses": 9,
-        "trade_pending": 2,
+        "trade_pending": 1,
         "neutral_accuracy": 0.0,
         "neutral_wins": 0,
         "neutral_losses": 7,
         "neutral_pending": 1,
         "overall_accuracy": 23.8,
         "evaluated_signals": [
+          {
+            "entry_date": "2026-10-30",
+            "signal_type": "NEUTRAL",
+            "entry_price": 245.5,
+            "take_profit_price": null,
+            "stop_loss_price": null,
+            "status": "LOSS",
+            "reason": "THRESHOLD_BREACHED",
+            "resolved_date": "2026-11-06",
+            "resolved_price": 212.5,
+            "holding_bars": 5,
+            "return_pct": -13.44
+          },
           {
             "entry_date": "2026-11-02",
             "signal_type": "BULLISH",
@@ -3565,7 +3578,7 @@
             "resolved_date": null,
             "resolved_price": null,
             "holding_bars": 3,
-            "return_pct": 0.22
+            "return_pct": -1.54
           },
           {
             "entry_date": "2026-12-02",
@@ -3579,19 +3592,6 @@
             "resolved_price": null,
             "holding_bars": 1,
             "return_pct": 0.0
-          },
-          {
-            "entry_date": "2026-12-03",
-            "signal_type": "BULLISH",
-            "entry_price": 228.0,
-            "take_profit_price": 246.24,
-            "stop_loss_price": 216.6,
-            "status": "PENDING",
-            "reason": "PENDING_ACTIVE",
-            "resolved_date": null,
-            "resolved_price": null,
-            "holding_bars": 0,
-            "return_pct": 0.0
           }
         ]
       }
@@ -3602,67 +3602,67 @@
       "type": "stock",
       "market": "TW",
       "date": "2026-12-03",
-      "close": 278.0,
+      "close": 273.5,
       "prev_close": 273.5,
-      "change": 4.5,
-      "change_pct": 1.65,
-      "volume": 6642433.0,
-      "vol_ratio": 0.52,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "volume": 9686155.0,
+      "vol_ratio": 0.76,
       "pe_ratio": 11.16,
       "dividend_yield": 5.7,
       "pb_ratio": 3.26,
-      "ma5": 276.7,
-      "ma10": 271.7,
-      "ma20": 275.5,
-      "ma60": 311.0,
+      "ma5": 275.8,
+      "ma10": 271.25,
+      "ma20": 275.27,
+      "ma60": 310.93,
       "support_20": 247.5,
       "resistance_20": 307.0,
-      "kd_k": 75.0,
-      "kd_d": 67.7,
-      "rsi": 50.7,
-      "macd_dif": -8.76,
-      "macd_signal": -11.56,
-      "macd_osc": 2.8,
+      "kd_k": 70.8,
+      "kd_d": 66.2,
+      "rsi": 48.6,
+      "macd_dif": -9.12,
+      "macd_signal": -11.63,
+      "macd_osc": 2.51,
       "institutional_flows": {
         "market": "TW",
-        "foreign_net_lots": 553,
-        "trust_net_lots": 598,
-        "dealer_net_lots": 332,
-        "total_net_lots": 1483,
-        "major_ratio_pct": 67.5,
-        "trend": "偏多",
-        "flow_summary": "外資與投信偏多買超，籌碼集中度提升，主力資金進駐護盤。"
+        "foreign_net_lots": -1031,
+        "trust_net_lots": -581,
+        "dealer_net_lots": -387,
+        "total_net_lots": -1999,
+        "major_ratio_pct": 65.0,
+        "trend": "偏空",
+        "flow_summary": "三大法人短線小幅調節，籌碼回檔沉澱，留意均線防守。"
       },
       "turnover_info": {
-        "turnover_yi": 18.44,
-        "rank": 99,
-        "share_pct": 0.19
+        "turnover_yi": 26.66,
+        "rank": 88,
+        "share_pct": 0.22
       },
       "action_plan": {
-        "verdict": "拉回低接",
-        "verdict_color": "indigo",
-        "can_buy": true,
-        "buy_status": "等拉回低接",
-        "buy_price": 275.5,
+        "verdict": "空手觀望",
+        "verdict_color": "slate",
+        "can_buy": false,
+        "buy_status": "暫時觀望",
+        "buy_price": 268.03,
         "breakout_buy_price": 307.0,
-        "buy_note": "回測 275.50 元附近買進",
-        "sell_status": "守穩防守價續抱",
-        "take_profit_price": 339.0,
+        "buy_note": "待重新站穩月線 275.27 元再進場",
+        "sell_status": "跌破 247.50 元停損出場",
+        "take_profit_price": 325.5,
         "stop_loss_price": 247.5,
-        "sell_note": "漲至 339.00 元停利 / 跌破 247.50 元停損"
+        "sell_note": "漲至 325.50 元停利 / 跌破 247.50 元停損"
       },
       "signals": [],
       "score": 1.0,
       "conf_stars": "⭐⭐",
       "conf_text": "觀望整理",
       "recommendation_reason": "技術指標平穩，處於常態波動區間",
-      "beginner_tip": "目前處於波段震盪盤整區間。高檔壓力位在 307.00元，低檔支撐在 247.50元。",
+      "beginner_tip": "短線跌破月線整理中。建議先以觀望為主，靜待股價重新站上 275.27 元或打出支撐再考慮進場。",
       "trade_levels": {
         "breakout_entry": 307.0,
-        "pullback_entry": 275.5,
+        "pullback_entry": 268.03,
         "stop_loss": 247.5,
-        "take_profit": 339.0,
-        "upside_pct": 21.9
+        "take_profit": 325.5,
+        "upside_pct": 19.0
       },
       "history_kline": [
         {
@@ -4434,29 +4434,42 @@
         },
         {
           "time": "2026-12-03",
-          "open": 273.5,
-          "high": 280.5,
-          "low": 273.0,
-          "close": 278.0,
-          "volume": 6642433.0,
-          "ma20": 275.5,
-          "ma60": 311.0,
-          "macd_dif": -8.76,
-          "macd_signal": -11.56,
-          "macd_osc": 2.8
+          "open": 279.0,
+          "high": 282.5,
+          "low": 272.0,
+          "close": 273.5,
+          "volume": 9686155.0,
+          "ma20": 275.27,
+          "ma60": 310.93,
+          "macd_dif": -9.12,
+          "macd_signal": -11.63,
+          "macd_osc": 2.51
         }
       ],
       "signal_evaluation": {
         "trade_win_rate": 55.6,
         "trade_wins": 5,
         "trade_losses": 4,
-        "trade_pending": 1,
+        "trade_pending": 0,
         "neutral_accuracy": 0.0,
         "neutral_wins": 0,
         "neutral_losses": 4,
         "neutral_pending": 2,
         "overall_accuracy": 38.5,
         "evaluated_signals": [
+          {
+            "entry_date": "2026-10-27",
+            "signal_type": "BULLISH",
+            "entry_price": 327.5,
+            "take_profit_price": 353.7,
+            "stop_loss_price": 311.12,
+            "status": "LOSS",
+            "reason": "STOP_LOSS",
+            "resolved_date": "2026-10-30",
+            "resolved_price": 311.12,
+            "holding_bars": 3,
+            "return_pct": -5.0
+          },
           {
             "entry_date": "2026-10-29",
             "signal_type": "NEUTRAL",
@@ -4547,19 +4560,6 @@
             "resolved_price": null,
             "holding_bars": 3,
             "return_pct": 0.0
-          },
-          {
-            "entry_date": "2026-12-03",
-            "signal_type": "BULLISH",
-            "entry_price": 278.0,
-            "take_profit_price": 300.24,
-            "stop_loss_price": 264.1,
-            "status": "PENDING",
-            "reason": "PENDING_ACTIVE",
-            "resolved_date": null,
-            "resolved_price": null,
-            "holding_bars": 0,
-            "return_pct": 0.0
           }
         ]
       }
@@ -4570,54 +4570,54 @@
       "type": "stock",
       "market": "TW",
       "date": "2026-12-03",
-      "close": 1235.0,
+      "close": 1125.0,
       "prev_close": 1125.0,
-      "change": 110.0,
-      "change_pct": 9.78,
-      "volume": 21169781.0,
-      "vol_ratio": 1.15,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "volume": 16479093.0,
+      "vol_ratio": 0.89,
       "pe_ratio": 33.78,
       "dividend_yield": 1.03,
       "pb_ratio": 9.18,
-      "ma5": 1163.0,
-      "ma10": 1096.5,
-      "ma20": 1123.25,
-      "ma60": 1505.08,
+      "ma5": 1141.0,
+      "ma10": 1085.5,
+      "ma20": 1117.75,
+      "ma60": 1503.25,
       "support_20": 864.0,
       "resistance_20": 1335.0,
-      "kd_k": 83.4,
-      "kd_d": 71.5,
-      "rsi": 49.7,
-      "macd_dif": -74.74,
-      "macd_signal": -112.4,
-      "macd_osc": 37.66,
+      "kd_k": 74.2,
+      "kd_d": 68.4,
+      "rsi": 42.0,
+      "macd_dif": -83.51,
+      "macd_signal": -114.16,
+      "macd_osc": 30.64,
       "institutional_flows": {
         "market": "TW",
-        "foreign_net_lots": 3895,
-        "trust_net_lots": 1905,
-        "dealer_net_lots": 1058,
-        "total_net_lots": 6858,
-        "major_ratio_pct": 79.7,
-        "trend": "偏多",
-        "flow_summary": "外資與投信偏多買超，籌碼集中度提升，主力資金進駐護盤。"
+        "foreign_net_lots": -2053,
+        "trust_net_lots": -989,
+        "dealer_net_lots": -659,
+        "total_net_lots": -3701,
+        "major_ratio_pct": 65.0,
+        "trend": "中性",
+        "flow_summary": "三大法人多空互見，主力動向中性平衡，呈現震盪換手。"
       },
       "turnover_info": {
-        "turnover_yi": 256.83,
-        "rank": 6,
-        "share_pct": 2.66
+        "turnover_yi": 189.57,
+        "rank": 14,
+        "share_pct": 1.57
       },
       "action_plan": {
         "verdict": "拉回低接",
         "verdict_color": "indigo",
         "can_buy": true,
         "buy_status": "等拉回低接",
-        "buy_price": 1123.25,
+        "buy_price": 1117.75,
         "breakout_buy_price": 1335.0,
-        "buy_note": "回測 1123.25 元附近買進",
+        "buy_note": "回測 1117.75 元附近買進",
         "sell_status": "守穩防守價續抱",
-        "take_profit_price": 1977.0,
+        "take_profit_price": 1647.0,
         "stop_loss_price": 864.0,
-        "sell_note": "漲至 1977.00 元停利 / 跌破 864.00 元停損"
+        "sell_note": "漲至 1647.00 元停利 / 跌破 864.00 元停損"
       },
       "signals": [],
       "score": 1.0,
@@ -4627,10 +4627,10 @@
       "beginner_tip": "目前處於波段震盪盤整區間。高檔壓力位在 1335.00元，低檔支撐在 864.00元。",
       "trade_levels": {
         "breakout_entry": 1335.0,
-        "pullback_entry": 1123.25,
+        "pullback_entry": 1117.75,
         "stop_loss": 864.0,
-        "take_profit": 1977.0,
-        "upside_pct": 60.1
+        "take_profit": 1647.0,
+        "upside_pct": 46.4
       },
       "history_kline": [
         {
@@ -5402,16 +5402,16 @@
         },
         {
           "time": "2026-12-03",
-          "open": 1155.0,
-          "high": 1235.0,
-          "low": 1145.0,
-          "close": 1235.0,
-          "volume": 21169781.0,
-          "ma20": 1123.25,
-          "ma60": 1505.08,
-          "macd_dif": -74.74,
-          "macd_signal": -112.4,
-          "macd_osc": 37.66
+          "open": 1210.0,
+          "high": 1225.0,
+          "low": 1110.0,
+          "close": 1125.0,
+          "volume": 16479093.0,
+          "ma20": 1117.75,
+          "ma60": 1503.25,
+          "macd_dif": -83.51,
+          "macd_signal": -114.16,
+          "macd_osc": 30.64
         }
       ],
       "signal_evaluation": {
@@ -5527,7 +5527,7 @@
             "resolved_date": null,
             "resolved_price": null,
             "holding_bars": 3,
-            "return_pct": 6.01
+            "return_pct": -3.43
           }
         ]
       }
@@ -5538,67 +5538,67 @@
       "type": "stock",
       "market": "TW",
       "date": "2026-12-03",
-      "close": 94.7,
+      "close": 92.9,
       "prev_close": 92.9,
-      "change": 1.8,
-      "change_pct": 1.94,
-      "volume": 66930530.0,
-      "vol_ratio": 0.42,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "volume": 131082211.0,
+      "vol_ratio": 0.82,
       "pe_ratio": 13.72,
       "dividend_yield": 2.81,
       "pb_ratio": 2.47,
-      "ma5": 92.3,
-      "ma10": 90.34,
-      "ma20": 93.4,
-      "ma60": 123.07,
+      "ma5": 91.94,
+      "ma10": 90.16,
+      "ma20": 93.3,
+      "ma60": 123.04,
       "support_20": 79.4,
       "resistance_20": 107.5,
-      "kd_k": 65.1,
-      "kd_d": 55.9,
-      "rsi": 44.6,
-      "macd_dif": -6.64,
-      "macd_signal": -8.59,
-      "macd_osc": 1.95,
+      "kd_k": 61.3,
+      "kd_d": 54.6,
+      "rsi": 42.9,
+      "macd_dif": -6.79,
+      "macd_signal": -8.62,
+      "macd_osc": 1.83,
       "institutional_flows": {
         "market": "TW",
-        "foreign_net_lots": 4498,
-        "trust_net_lots": 6024,
-        "dealer_net_lots": 3347,
-        "total_net_lots": 13869,
-        "major_ratio_pct": 67.9,
-        "trend": "偏多",
-        "flow_summary": "外資與投信偏多買超，籌碼集中度提升，主力資金進駐護盤。"
+        "foreign_net_lots": -15048,
+        "trust_net_lots": -7865,
+        "dealer_net_lots": -5243,
+        "total_net_lots": -28156,
+        "major_ratio_pct": 65.0,
+        "trend": "偏空",
+        "flow_summary": "三大法人短線小幅調節，籌碼回檔沉澱，留意均線防守。"
       },
       "turnover_info": {
-        "turnover_yi": 62.71,
-        "rank": 34,
-        "share_pct": 0.65
+        "turnover_yi": 123.94,
+        "rank": 21,
+        "share_pct": 1.03
       },
       "action_plan": {
-        "verdict": "拉回低接",
-        "verdict_color": "indigo",
-        "can_buy": true,
-        "buy_status": "等拉回低接",
-        "buy_price": 93.4,
+        "verdict": "空手觀望",
+        "verdict_color": "slate",
+        "can_buy": false,
+        "buy_status": "暫時觀望",
+        "buy_price": 91.04,
         "breakout_buy_price": 107.5,
-        "buy_note": "回測 93.40 元附近買進",
-        "sell_status": "守穩防守價續抱",
-        "take_profit_price": 125.3,
+        "buy_note": "待重新站穩月線 93.30 元再進場",
+        "sell_status": "跌破 79.40 元停損出場",
+        "take_profit_price": 119.9,
         "stop_loss_price": 79.4,
-        "sell_note": "漲至 125.30 元停利 / 跌破 79.40 元停損"
+        "sell_note": "漲至 119.90 元停利 / 跌破 79.40 元停損"
       },
       "signals": [],
       "score": 1.0,
       "conf_stars": "⭐⭐",
       "conf_text": "觀望整理",
       "recommendation_reason": "技術指標平穩，處於常態波動區間",
-      "beginner_tip": "目前處於波段震盪盤整區間。高檔壓力位在 107.50元，低檔支撐在 79.40元。",
+      "beginner_tip": "短線跌破月線整理中。建議先以觀望為主，靜待股價重新站上 93.30 元或打出支撐再考慮進場。",
       "trade_levels": {
         "breakout_entry": 107.5,
-        "pullback_entry": 93.4,
+        "pullback_entry": 91.04,
         "stop_loss": 79.4,
-        "take_profit": 125.3,
-        "upside_pct": 32.3
+        "take_profit": 119.9,
+        "upside_pct": 29.1
       },
       "history_kline": [
         {
@@ -6370,29 +6370,42 @@
         },
         {
           "time": "2026-12-03",
-          "open": 92.2,
-          "high": 94.9,
-          "low": 92.0,
-          "close": 94.7,
-          "volume": 66930530.0,
-          "ma20": 93.4,
-          "ma60": 123.07,
-          "macd_dif": -6.64,
-          "macd_signal": -8.59,
-          "macd_osc": 1.95
+          "open": 97.4,
+          "high": 98.3,
+          "low": 91.4,
+          "close": 92.9,
+          "volume": 131082211.0,
+          "ma20": 93.3,
+          "ma60": 123.04,
+          "macd_dif": -6.79,
+          "macd_signal": -8.62,
+          "macd_osc": 1.83
         }
       ],
       "signal_evaluation": {
         "trade_win_rate": 77.8,
         "trade_wins": 7,
         "trade_losses": 2,
-        "trade_pending": 2,
+        "trade_pending": 1,
         "neutral_accuracy": 0.0,
         "neutral_wins": 0,
         "neutral_losses": 1,
         "neutral_pending": 2,
         "overall_accuracy": 70.0,
         "evaluated_signals": [
+          {
+            "entry_date": "2026-10-20",
+            "signal_type": "BEARISH",
+            "entry_price": 127.0,
+            "take_profit_price": 116.84,
+            "stop_loss_price": 133.35,
+            "status": "WIN",
+            "reason": "TAKE_PROFIT",
+            "resolved_date": "2026-10-29",
+            "resolved_price": 116.84,
+            "holding_bars": 6,
+            "return_pct": 8.0
+          },
           {
             "entry_date": "2026-10-30",
             "signal_type": "BEARISH",
@@ -6469,7 +6482,7 @@
             "resolved_date": null,
             "resolved_price": null,
             "holding_bars": 2,
-            "return_pct": -0.11
+            "return_pct": -2.0
           },
           {
             "entry_date": "2026-12-02",
@@ -6483,19 +6496,6 @@
             "resolved_price": null,
             "holding_bars": 1,
             "return_pct": 0.0
-          },
-          {
-            "entry_date": "2026-12-03",
-            "signal_type": "BULLISH",
-            "entry_price": 94.7,
-            "take_profit_price": 102.28,
-            "stop_loss_price": 89.97,
-            "status": "PENDING",
-            "reason": "PENDING_ACTIVE",
-            "resolved_date": null,
-            "resolved_price": null,
-            "holding_bars": 0,
-            "return_pct": 0.0
           }
         ]
       }
@@ -6506,54 +6506,54 @@
       "type": "stock",
       "market": "TW",
       "date": "2026-12-03",
-      "close": 167.0,
+      "close": 165.0,
       "prev_close": 165.0,
-      "change": 2.0,
-      "change_pct": 1.21,
-      "volume": 20368502.0,
-      "vol_ratio": 0.71,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "volume": 23021649.0,
+      "vol_ratio": 0.8,
       "pe_ratio": 11.09,
       "dividend_yield": 3.33,
       "pb_ratio": 2.12,
-      "ma5": 165.6,
-      "ma10": 160.55,
-      "ma20": 162.72,
-      "ma60": 177.89,
+      "ma5": 165.2,
+      "ma10": 160.35,
+      "ma20": 162.62,
+      "ma60": 177.86,
       "support_20": 143.0,
       "resistance_20": 181.0,
-      "kd_k": 78.7,
-      "kd_d": 70.3,
-      "rsi": 47.8,
-      "macd_dif": -3.42,
-      "macd_signal": -5.21,
-      "macd_osc": 1.79,
+      "kd_k": 76.4,
+      "kd_d": 69.5,
+      "rsi": 46.6,
+      "macd_dif": -3.58,
+      "macd_signal": -5.25,
+      "macd_osc": 1.66,
       "institutional_flows": {
         "market": "TW",
-        "foreign_net_lots": 2314,
-        "trust_net_lots": 1833,
-        "dealer_net_lots": 1018,
-        "total_net_lots": 5165,
-        "major_ratio_pct": 66.8,
-        "trend": "偏多",
-        "flow_summary": "外資與投信偏多買超，籌碼集中度提升，主力資金進駐護盤。"
+        "foreign_net_lots": -2578,
+        "trust_net_lots": -1381,
+        "dealer_net_lots": -921,
+        "total_net_lots": -4880,
+        "major_ratio_pct": 65.0,
+        "trend": "中性",
+        "flow_summary": "三大法人多空互見，主力動向中性平衡，呈現震盪換手。"
       },
       "turnover_info": {
-        "turnover_yi": 33.57,
-        "rank": 64,
-        "share_pct": 0.35
+        "turnover_yi": 38.17,
+        "rank": 73,
+        "share_pct": 0.32
       },
       "action_plan": {
         "verdict": "拉回低接",
         "verdict_color": "indigo",
         "can_buy": true,
         "buy_status": "等拉回低接",
-        "buy_price": 162.72,
+        "buy_price": 162.62,
         "breakout_buy_price": 181.0,
-        "buy_note": "回測 162.72 元附近買進",
+        "buy_note": "回測 162.62 元附近買進",
         "sell_status": "守穩防守價續抱",
-        "take_profit_price": 215.0,
+        "take_profit_price": 209.0,
         "stop_loss_price": 143.0,
-        "sell_note": "漲至 215.00 元停利 / 跌破 143.00 元停損"
+        "sell_note": "漲至 209.00 元停利 / 跌破 143.00 元停損"
       },
       "signals": [],
       "score": 1.0,
@@ -6563,10 +6563,10 @@
       "beginner_tip": "目前處於波段震盪盤整區間。高檔壓力位在 181.00元，低檔支撐在 143.00元。",
       "trade_levels": {
         "breakout_entry": 181.0,
-        "pullback_entry": 162.72,
+        "pullback_entry": 162.62,
         "stop_loss": 143.0,
-        "take_profit": 215.0,
-        "upside_pct": 28.7
+        "take_profit": 209.0,
+        "upside_pct": 26.7
       },
       "history_kline": [
         {
@@ -7338,16 +7338,16 @@
         },
         {
           "time": "2026-12-03",
-          "open": 165.5,
-          "high": 167.0,
-          "low": 161.5,
-          "close": 167.0,
-          "volume": 20368502.0,
-          "ma20": 162.72,
-          "ma60": 177.89,
-          "macd_dif": -3.42,
-          "macd_signal": -5.21,
-          "macd_osc": 1.79
+          "open": 170.5,
+          "high": 172.0,
+          "low": 162.0,
+          "close": 165.0,
+          "volume": 23021649.0,
+          "ma20": 162.62,
+          "ma60": 177.86,
+          "macd_dif": -3.58,
+          "macd_signal": -5.25,
+          "macd_osc": 1.66
         }
       ],
       "signal_evaluation": {
@@ -7437,7 +7437,7 @@
             "resolved_date": null,
             "resolved_price": null,
             "holding_bars": 5,
-            "return_pct": 0.0
+            "return_pct": -1.2
           },
           {
             "entry_date": "2026-11-27",
@@ -7463,7 +7463,7 @@
             "resolved_date": null,
             "resolved_price": null,
             "holding_bars": 3,
-            "return_pct": 0.0
+            "return_pct": -1.2
           }
         ]
       }
@@ -7474,67 +7474,67 @@
       "type": "stock",
       "market": "TW",
       "date": "2026-12-03",
-      "close": 270.5,
+      "close": 265.5,
       "prev_close": 265.5,
-      "change": 5.0,
-      "change_pct": 1.88,
-      "volume": 5072042.0,
-      "vol_ratio": 0.59,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "volume": 7627061.0,
+      "vol_ratio": 0.89,
       "pe_ratio": 7.6,
       "dividend_yield": 4.52,
       "pb_ratio": 2.41,
-      "ma5": 270.0,
-      "ma10": 266.35,
-      "ma20": 277.12,
-      "ma60": 328.68,
+      "ma5": 269.0,
+      "ma10": 265.85,
+      "ma20": 276.88,
+      "ma60": 328.6,
       "support_20": 242.5,
       "resistance_20": 325.5,
-      "kd_k": 69.1,
-      "kd_d": 59.6,
-      "rsi": 44.0,
-      "macd_dif": -16.17,
-      "macd_signal": -18.64,
-      "macd_osc": 2.47,
+      "kd_k": 64.4,
+      "kd_d": 58.0,
+      "rsi": 41.4,
+      "macd_dif": -16.57,
+      "macd_signal": -18.72,
+      "macd_osc": 2.15,
       "institutional_flows": {
         "market": "TW",
-        "foreign_net_lots": 479,
-        "trust_net_lots": 456,
-        "dealer_net_lots": 254,
-        "total_net_lots": 1189,
-        "major_ratio_pct": 67.8,
-        "trend": "中性",
-        "flow_summary": "三大法人多空互見，主力動向中性平衡，呈現震盪換手。"
+        "foreign_net_lots": -950,
+        "trust_net_lots": -458,
+        "dealer_net_lots": -305,
+        "total_net_lots": -1713,
+        "major_ratio_pct": 65.0,
+        "trend": "偏空",
+        "flow_summary": "三大法人短線小幅調節，籌碼回檔沉澱，留意均線防守。"
       },
       "turnover_info": {
-        "turnover_yi": 13.62,
-        "rank": 124,
-        "share_pct": 0.14
+        "turnover_yi": 20.5,
+        "rank": 102,
+        "share_pct": 0.17
       },
       "action_plan": {
         "verdict": "空手觀望",
         "verdict_color": "slate",
         "can_buy": false,
         "buy_status": "暫時觀望",
-        "buy_price": 265.09,
+        "buy_price": 260.19,
         "breakout_buy_price": 325.5,
-        "buy_note": "待重新站穩月線 277.12 元再進場",
+        "buy_note": "待重新站穩月線 276.88 元再進場",
         "sell_status": "跌破 242.50 元停損出場",
-        "take_profit_price": 326.5,
+        "take_profit_price": 311.5,
         "stop_loss_price": 242.5,
-        "sell_note": "漲至 326.50 元停利 / 跌破 242.50 元停損"
+        "sell_note": "漲至 311.50 元停利 / 跌破 242.50 元停損"
       },
       "signals": [],
       "score": 1.0,
       "conf_stars": "⭐⭐",
       "conf_text": "觀望整理",
       "recommendation_reason": "技術指標平穩，處於常態波動區間",
-      "beginner_tip": "短線跌破月線整理中。建議先以觀望為主，靜待股價重新站上 277.12 元或打出支撐再考慮進場。",
+      "beginner_tip": "短線跌破月線整理中。建議先以觀望為主，靜待股價重新站上 276.88 元或打出支撐再考慮進場。",
       "trade_levels": {
         "breakout_entry": 325.5,
-        "pullback_entry": 265.09,
+        "pullback_entry": 260.19,
         "stop_loss": 242.5,
-        "take_profit": 326.5,
-        "upside_pct": 20.7
+        "take_profit": 311.5,
+        "upside_pct": 17.3
       },
       "history_kline": [
         {
@@ -8306,16 +8306,16 @@
         },
         {
           "time": "2026-12-03",
-          "open": 265.0,
-          "high": 271.0,
-          "low": 264.0,
-          "close": 270.5,
-          "volume": 5072042.0,
-          "ma20": 277.12,
-          "ma60": 328.68,
-          "macd_dif": -16.17,
-          "macd_signal": -18.64,
-          "macd_osc": 2.47
+          "open": 275.0,
+          "high": 278.0,
+          "low": 263.0,
+          "close": 265.5,
+          "volume": 7627061.0,
+          "ma20": 276.88,
+          "ma60": 328.6,
+          "macd_dif": -16.57,
+          "macd_signal": -18.72,
+          "macd_osc": 2.15
         }
       ],
       "signal_evaluation": {
@@ -8442,54 +8442,54 @@
       "type": "stock",
       "market": "TW",
       "date": "2026-12-03",
-      "close": 1640.0,
+      "close": 1555.0,
       "prev_close": 1555.0,
-      "change": 85.0,
-      "change_pct": 5.47,
-      "volume": 2994487.0,
-      "vol_ratio": 0.52,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "volume": 5781252.0,
+      "vol_ratio": 1.01,
       "pe_ratio": 13.72,
       "dividend_yield": 10.56,
       "pb_ratio": 4.83,
-      "ma5": 1652.0,
-      "ma10": 1547.0,
-      "ma20": 1554.25,
-      "ma60": 1900.58,
+      "ma5": 1635.0,
+      "ma10": 1538.5,
+      "ma20": 1550.0,
+      "ma60": 1899.17,
       "support_20": 1275.0,
       "resistance_20": 1785.0,
-      "kd_k": 68.5,
-      "kd_d": 64.0,
-      "rsi": 50.2,
-      "macd_dif": -58.29,
-      "macd_signal": -96.43,
-      "macd_osc": 38.14,
+      "kd_k": 62.9,
+      "kd_d": 62.2,
+      "rsi": 46.4,
+      "macd_dif": -65.07,
+      "macd_signal": -97.79,
+      "macd_osc": 32.72,
       "institutional_flows": {
         "market": "TW",
-        "foreign_net_lots": 249,
-        "trust_net_lots": 270,
-        "dealer_net_lots": 150,
-        "total_net_lots": 669,
-        "major_ratio_pct": 73.2,
-        "trend": "偏多",
-        "flow_summary": "外資與投信偏多買超，籌碼集中度提升，主力資金進駐護盤。"
+        "foreign_net_lots": -817,
+        "trust_net_lots": -347,
+        "dealer_net_lots": -231,
+        "total_net_lots": -1395,
+        "major_ratio_pct": 65.0,
+        "trend": "中性",
+        "flow_summary": "三大法人多空互見，主力動向中性平衡，呈現震盪換手。"
       },
       "turnover_info": {
-        "turnover_yi": 48.46,
-        "rank": 45,
-        "share_pct": 0.5
+        "turnover_yi": 92.88,
+        "rank": 33,
+        "share_pct": 0.77
       },
       "action_plan": {
         "verdict": "拉回低接",
         "verdict_color": "indigo",
         "can_buy": true,
         "buy_status": "等拉回低接",
-        "buy_price": 1554.25,
+        "buy_price": 1550.0,
         "breakout_buy_price": 1785.0,
-        "buy_note": "回測 1554.25 元附近買進",
+        "buy_note": "回測 1550.00 元附近買進",
         "sell_status": "守穩防守價續抱",
-        "take_profit_price": 2370.0,
+        "take_profit_price": 2115.0,
         "stop_loss_price": 1275.0,
-        "sell_note": "漲至 2370.00 元停利 / 跌破 1275.00 元停損"
+        "sell_note": "漲至 2115.00 元停利 / 跌破 1275.00 元停損"
       },
       "signals": [],
       "score": 1.0,
@@ -8499,10 +8499,10 @@
       "beginner_tip": "目前處於波段震盪盤整區間。高檔壓力位在 1785.00元，低檔支撐在 1275.00元。",
       "trade_levels": {
         "breakout_entry": 1785.0,
-        "pullback_entry": 1554.25,
+        "pullback_entry": 1550.0,
         "stop_loss": 1275.0,
-        "take_profit": 2370.0,
-        "upside_pct": 44.5
+        "take_profit": 2115.0,
+        "upside_pct": 36.0
       },
       "history_kline": [
         {
@@ -9274,16 +9274,16 @@
         },
         {
           "time": "2026-12-03",
-          "open": 1590.0,
-          "high": 1655.0,
-          "low": 1570.0,
-          "close": 1640.0,
-          "volume": 2994487.0,
-          "ma20": 1554.25,
-          "ma60": 1900.58,
-          "macd_dif": -58.29,
-          "macd_signal": -96.43,
-          "macd_osc": 38.14
+          "open": 1700.0,
+          "high": 1710.0,
+          "low": 1555.0,
+          "close": 1555.0,
+          "volume": 5781252.0,
+          "ma20": 1550.0,
+          "ma60": 1899.17,
+          "macd_dif": -65.07,
+          "macd_signal": -97.79,
+          "macd_osc": 32.72
         }
       ],
       "signal_evaluation": {
@@ -9410,67 +9410,67 @@
       "type": "stock",
       "market": "TW",
       "date": "2026-12-03",
-      "close": 456.0,
+      "close": 454.5,
       "prev_close": 454.5,
-      "change": 1.5,
-      "change_pct": 0.33,
-      "volume": 1717041.0,
-      "vol_ratio": 0.41,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "volume": 3274996.0,
+      "vol_ratio": 0.78,
       "pe_ratio": 13.99,
       "dividend_yield": 5.06,
       "pb_ratio": 3.7,
-      "ma5": 452.0,
-      "ma10": 441.65,
-      "ma20": 454.73,
-      "ma60": 521.29,
+      "ma5": 451.7,
+      "ma10": 441.5,
+      "ma20": 454.65,
+      "ma60": 521.27,
       "support_20": 406.0,
       "resistance_20": 540.0,
-      "kd_k": 70.1,
-      "kd_d": 58.2,
-      "rsi": 43.8,
-      "macd_dif": -20.96,
-      "macd_signal": -25.46,
-      "macd_osc": 4.5,
+      "kd_k": 69.3,
+      "kd_d": 57.9,
+      "rsi": 43.3,
+      "macd_dif": -21.08,
+      "macd_signal": -25.49,
+      "macd_osc": 4.41,
       "institutional_flows": {
         "market": "TW",
-        "foreign_net_lots": 113,
-        "trust_net_lots": 155,
-        "dealer_net_lots": 86,
-        "total_net_lots": 354,
-        "major_ratio_pct": 65.5,
-        "trend": "偏多",
-        "flow_summary": "外資與投信偏多買超，籌碼集中度提升，主力資金進駐護盤。"
+        "foreign_net_lots": -358,
+        "trust_net_lots": -196,
+        "dealer_net_lots": -131,
+        "total_net_lots": -685,
+        "major_ratio_pct": 65.0,
+        "trend": "偏空",
+        "flow_summary": "三大法人短線小幅調節，籌碼回檔沉澱，留意均線防守。"
       },
       "turnover_info": {
-        "turnover_yi": 7.81,
-        "rank": 167,
-        "share_pct": 0.08
+        "turnover_yi": 14.83,
+        "rank": 125,
+        "share_pct": 0.12
       },
       "action_plan": {
-        "verdict": "拉回低接",
-        "verdict_color": "indigo",
-        "can_buy": true,
-        "buy_status": "等拉回低接",
-        "buy_price": 454.73,
+        "verdict": "空手觀望",
+        "verdict_color": "slate",
+        "can_buy": false,
+        "buy_status": "暫時觀望",
+        "buy_price": 445.41,
         "breakout_buy_price": 540.0,
-        "buy_note": "回測 454.73 元附近買進",
-        "sell_status": "守穩防守價續抱",
-        "take_profit_price": 556.0,
+        "buy_note": "待重新站穩月線 454.65 元再進場",
+        "sell_status": "跌破 406.00 元停損出場",
+        "take_profit_price": 551.5,
         "stop_loss_price": 406.0,
-        "sell_note": "漲至 556.00 元停利 / 跌破 406.00 元停損"
+        "sell_note": "漲至 551.50 元停利 / 跌破 406.00 元停損"
       },
       "signals": [],
       "score": 1.0,
       "conf_stars": "⭐⭐",
       "conf_text": "觀望整理",
       "recommendation_reason": "技術指標平穩，處於常態波動區間",
-      "beginner_tip": "目前處於波段震盪盤整區間。高檔壓力位在 540.00元，低檔支撐在 406.00元。",
+      "beginner_tip": "短線跌破月線整理中。建議先以觀望為主，靜待股價重新站上 454.65 元或打出支撐再考慮進場。",
       "trade_levels": {
         "breakout_entry": 540.0,
-        "pullback_entry": 454.73,
+        "pullback_entry": 445.41,
         "stop_loss": 406.0,
-        "take_profit": 556.0,
-        "upside_pct": 21.9
+        "take_profit": 551.5,
+        "upside_pct": 21.3
       },
       "history_kline": [
         {
@@ -10242,29 +10242,42 @@
         },
         {
           "time": "2026-12-03",
-          "open": 449.5,
-          "high": 458.5,
-          "low": 449.5,
-          "close": 456.0,
-          "volume": 1717041.0,
-          "ma20": 454.73,
-          "ma60": 521.29,
-          "macd_dif": -20.96,
-          "macd_signal": -25.46,
-          "macd_osc": 4.5
+          "open": 458.0,
+          "high": 462.0,
+          "low": 446.0,
+          "close": 454.5,
+          "volume": 3274996.0,
+          "ma20": 454.65,
+          "ma60": 521.27,
+          "macd_dif": -21.08,
+          "macd_signal": -25.49,
+          "macd_osc": 4.41
         }
       ],
       "signal_evaluation": {
         "trade_win_rate": 36.4,
         "trade_wins": 4,
         "trade_losses": 7,
-        "trade_pending": 1,
+        "trade_pending": 0,
         "neutral_accuracy": 0.0,
         "neutral_wins": 0,
         "neutral_losses": 3,
         "neutral_pending": 1,
         "overall_accuracy": 28.6,
         "evaluated_signals": [
+          {
+            "entry_date": "2026-10-13",
+            "signal_type": "NEUTRAL",
+            "entry_price": 546.0,
+            "take_profit_price": null,
+            "stop_loss_price": null,
+            "status": "LOSS",
+            "reason": "THRESHOLD_BREACHED",
+            "resolved_date": "2026-10-27",
+            "resolved_price": 608.0,
+            "holding_bars": 9,
+            "return_pct": 11.36
+          },
           {
             "entry_date": "2026-10-14",
             "signal_type": "BULLISH",
@@ -10355,19 +10368,6 @@
             "resolved_price": null,
             "holding_bars": 3,
             "return_pct": 0.0
-          },
-          {
-            "entry_date": "2026-12-03",
-            "signal_type": "BULLISH",
-            "entry_price": 456.0,
-            "take_profit_price": 492.48,
-            "stop_loss_price": 433.2,
-            "status": "PENDING",
-            "reason": "PENDING_ACTIVE",
-            "resolved_date": null,
-            "resolved_price": null,
-            "holding_bars": 0,
-            "return_pct": 0.0
           }
         ]
       }
@@ -10378,67 +10378,67 @@
       "type": "stock",
       "market": "TW",
       "date": "2026-12-03",
-      "close": 826.0,
+      "close": 759.0,
       "prev_close": 759.0,
-      "change": 67.0,
-      "change_pct": 8.83,
-      "volume": 40099521.0,
-      "vol_ratio": 1.19,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "volume": 55678123.0,
+      "vol_ratio": 1.65,
       "pe_ratio": 39.29,
       "dividend_yield": 0.26,
       "pb_ratio": 7.01,
-      "ma5": 744.4,
-      "ma10": 665.8,
-      "ma20": 700.65,
-      "ma60": 954.07,
+      "ma5": 731.0,
+      "ma10": 659.1,
+      "ma20": 697.3,
+      "ma60": 952.95,
       "support_20": 484.5,
       "resistance_20": 894.0,
-      "kd_k": 84.2,
-      "kd_d": 68.9,
-      "rsi": 53.0,
-      "macd_dif": -53.57,
-      "macd_signal": -86.91,
-      "macd_osc": 33.34,
+      "kd_k": 77.9,
+      "kd_d": 66.8,
+      "rsi": 47.9,
+      "macd_dif": -58.92,
+      "macd_signal": -87.98,
+      "macd_osc": 29.06,
       "institutional_flows": {
         "market": "TW",
-        "foreign_net_lots": 7635,
-        "trust_net_lots": 3609,
-        "dealer_net_lots": 2005,
-        "total_net_lots": 13249,
-        "major_ratio_pct": 78.2,
-        "trend": "偏多",
-        "flow_summary": "外資與投信偏多買超，籌碼集中度提升，主力資金進駐護盤。"
+        "foreign_net_lots": -12862,
+        "trust_net_lots": -3341,
+        "dealer_net_lots": -2227,
+        "total_net_lots": -18430,
+        "major_ratio_pct": 65.0,
+        "trend": "中性",
+        "flow_summary": "三大法人多空互見，主力動向中性平衡，呈現震盪換手。"
       },
       "turnover_info": {
-        "turnover_yi": 327.85,
+        "turnover_yi": 440.27,
         "rank": 3,
-        "share_pct": 3.4
+        "share_pct": 3.66
       },
       "action_plan": {
         "verdict": "拉回低接",
         "verdict_color": "indigo",
         "can_buy": true,
         "buy_status": "等拉回低接",
-        "buy_price": 700.65,
+        "buy_price": 697.3,
         "breakout_buy_price": 894.0,
-        "buy_note": "回測 700.65 元附近買進",
+        "buy_note": "回測 697.30 元附近買進",
         "sell_status": "守穩防守價續抱",
-        "take_profit_price": 1509.0,
+        "take_profit_price": 1308.0,
         "stop_loss_price": 484.5,
-        "sell_note": "漲至 1509.00 元停利 / 跌破 484.50 元停損"
+        "sell_note": "漲至 1308.00 元停利 / 跌破 484.50 元停損"
       },
       "signals": [],
-      "score": 1.0,
-      "conf_stars": "⭐⭐",
-      "conf_text": "觀望整理",
-      "recommendation_reason": "技術指標平穩，處於常態波動區間",
+      "score": 2.0,
+      "conf_stars": "⭐⭐⭐",
+      "conf_text": "中等信心",
+      "recommendation_reason": "量能放大達 1.65 倍",
       "beginner_tip": "目前處於波段震盪盤整區間。高檔壓力位在 894.00元，低檔支撐在 484.50元。",
       "trade_levels": {
         "breakout_entry": 894.0,
-        "pullback_entry": 700.65,
+        "pullback_entry": 697.3,
         "stop_loss": 484.5,
-        "take_profit": 1509.0,
-        "upside_pct": 82.7
+        "take_profit": 1308.0,
+        "upside_pct": 72.3
       },
       "history_kline": [
         {
@@ -11210,16 +11210,16 @@
         },
         {
           "time": "2026-12-03",
-          "open": 779.0,
-          "high": 834.0,
-          "low": 767.0,
-          "close": 826.0,
-          "volume": 40099521.0,
-          "ma20": 700.65,
-          "ma60": 954.07,
-          "macd_dif": -53.57,
-          "macd_signal": -86.91,
-          "macd_osc": 33.34
+          "open": 820.0,
+          "high": 832.0,
+          "low": 744.0,
+          "close": 759.0,
+          "volume": 55678123.0,
+          "ma20": 697.3,
+          "ma60": 952.95,
+          "macd_dif": -58.92,
+          "macd_signal": -87.98,
+          "macd_osc": 29.06
         }
       ],
       "signal_evaluation": {
@@ -11335,7 +11335,7 @@
             "resolved_date": null,
             "resolved_price": null,
             "holding_bars": 2,
-            "return_pct": 5.76
+            "return_pct": -2.82
           }
         ]
       }
@@ -11346,54 +11346,54 @@
       "type": "stock",
       "market": "TW",
       "date": "2026-12-03",
-      "close": 588.0,
+      "close": 564.0,
       "prev_close": 564.0,
-      "change": 24.0,
-      "change_pct": 4.26,
-      "volume": 15957936.0,
-      "vol_ratio": 0.58,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "volume": 21076212.0,
+      "vol_ratio": 0.77,
       "pe_ratio": 32.38,
       "dividend_yield": 1.17,
       "pb_ratio": 5.89,
-      "ma5": 560.0,
-      "ma10": 526.8,
-      "ma20": 544.2,
-      "ma60": 628.6,
+      "ma5": 555.2,
+      "ma10": 524.4,
+      "ma20": 543.0,
+      "ma60": 628.2,
       "support_20": 451.0,
       "resistance_20": 630.0,
-      "kd_k": 78.8,
-      "kd_d": 63.6,
-      "rsi": 48.8,
-      "macd_dif": -18.84,
-      "macd_signal": -30.35,
-      "macd_osc": 11.52,
+      "kd_k": 73.3,
+      "kd_d": 61.8,
+      "rsi": 45.8,
+      "macd_dif": -20.75,
+      "macd_signal": -30.74,
+      "macd_osc": 9.98,
       "institutional_flows": {
         "market": "TW",
-        "foreign_net_lots": 1481,
-        "trust_net_lots": 1436,
-        "dealer_net_lots": 798,
-        "total_net_lots": 3715,
-        "major_ratio_pct": 71.4,
-        "trend": "偏多",
-        "flow_summary": "外資與投信偏多買超，籌碼集中度提升，主力資金進駐護盤。"
+        "foreign_net_lots": -2272,
+        "trust_net_lots": -1265,
+        "dealer_net_lots": -843,
+        "total_net_lots": -4380,
+        "major_ratio_pct": 65.0,
+        "trend": "中性",
+        "flow_summary": "三大法人多空互見，主力動向中性平衡，呈現震盪換手。"
       },
       "turnover_info": {
-        "turnover_yi": 93.17,
-        "rank": 24,
-        "share_pct": 0.97
+        "turnover_yi": 121.12,
+        "rank": 25,
+        "share_pct": 1.01
       },
       "action_plan": {
         "verdict": "拉回低接",
         "verdict_color": "indigo",
         "can_buy": true,
         "buy_status": "等拉回低接",
-        "buy_price": 544.2,
+        "buy_price": 543.0,
         "breakout_buy_price": 630.0,
-        "buy_note": "回測 544.20 元附近買進",
+        "buy_note": "回測 543.00 元附近買進",
         "sell_status": "守穩防守價續抱",
-        "take_profit_price": 862.0,
+        "take_profit_price": 790.0,
         "stop_loss_price": 451.0,
-        "sell_note": "漲至 862.00 元停利 / 跌破 451.00 元停損"
+        "sell_note": "漲至 790.00 元停利 / 跌破 451.00 元停損"
       },
       "signals": [],
       "score": 1.0,
@@ -11403,10 +11403,10 @@
       "beginner_tip": "目前處於波段震盪盤整區間。高檔壓力位在 630.00元，低檔支撐在 451.00元。",
       "trade_levels": {
         "breakout_entry": 630.0,
-        "pullback_entry": 544.2,
+        "pullback_entry": 543.0,
         "stop_loss": 451.0,
-        "take_profit": 862.0,
-        "upside_pct": 46.6
+        "take_profit": 790.0,
+        "upside_pct": 40.1
       },
       "history_kline": [
         {
@@ -12178,16 +12178,16 @@
         },
         {
           "time": "2026-12-03",
-          "open": 571.0,
+          "open": 585.0,
           "high": 593.0,
-          "low": 561.0,
-          "close": 588.0,
-          "volume": 15957936.0,
-          "ma20": 544.2,
-          "ma60": 628.6,
-          "macd_dif": -18.84,
-          "macd_signal": -30.35,
-          "macd_osc": 11.52
+          "low": 558.0,
+          "close": 564.0,
+          "volume": 21076212.0,
+          "ma20": 543.0,
+          "ma60": 628.2,
+          "macd_dif": -20.75,
+          "macd_signal": -30.74,
+          "macd_osc": 9.98
         }
       ],
       "signal_evaluation": {
@@ -12303,7 +12303,7 @@
             "resolved_date": null,
             "resolved_price": null,
             "holding_bars": 3,
-            "return_pct": 4.44
+            "return_pct": 0.18
           }
         ]
       }
@@ -12314,67 +12314,67 @@
       "type": "stock",
       "market": "TW",
       "date": "2026-12-03",
-      "close": 269.5,
+      "close": 256.0,
       "prev_close": 256.0,
-      "change": 13.5,
-      "change_pct": 5.27,
-      "volume": 17803438.0,
-      "vol_ratio": 0.55,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "volume": 35760886.0,
+      "vol_ratio": 1.1,
       "pe_ratio": 6.97,
       "dividend_yield": 6.25,
       "pb_ratio": 0.91,
-      "ma5": 256.6,
-      "ma10": 251.4,
-      "ma20": 252.3,
-      "ma60": 249.85,
+      "ma5": 253.9,
+      "ma10": 250.05,
+      "ma20": 251.62,
+      "ma60": 249.62,
       "support_20": 230.0,
       "resistance_20": 269.5,
-      "kd_k": 84.5,
-      "kd_d": 72.5,
-      "rsi": 57.2,
-      "macd_dif": 1.04,
-      "macd_signal": -0.36,
-      "macd_osc": 1.4,
+      "kd_k": 82.0,
+      "kd_d": 71.7,
+      "rsi": 48.9,
+      "macd_dif": -0.04,
+      "macd_signal": -0.58,
+      "macd_osc": 0.53,
       "institutional_flows": {
         "market": "TW",
-        "foreign_net_lots": 1567,
-        "trust_net_lots": 1602,
-        "dealer_net_lots": 890,
-        "total_net_lots": 4059,
-        "major_ratio_pct": 72.9,
-        "trend": "偏多",
-        "flow_summary": "外資與投信偏多買超，籌碼集中度提升，主力資金進駐護盤。"
+        "foreign_net_lots": -5507,
+        "trust_net_lots": -2146,
+        "dealer_net_lots": -1430,
+        "total_net_lots": -9083,
+        "major_ratio_pct": 65.0,
+        "trend": "中性",
+        "flow_summary": "三大法人多空互見，主力動向中性平衡，呈現震盪換手。"
       },
       "turnover_info": {
-        "turnover_yi": 47.15,
-        "rank": 48,
-        "share_pct": 0.49
+        "turnover_yi": 90.4,
+        "rank": 35,
+        "share_pct": 0.75
       },
       "action_plan": {
         "verdict": "拉回低接",
         "verdict_color": "indigo",
         "can_buy": true,
         "buy_status": "等拉回低接",
-        "buy_price": 252.3,
+        "buy_price": 251.62,
         "breakout_buy_price": 269.5,
-        "buy_note": "回測 252.30 元附近買進",
+        "buy_note": "回測 251.62 元附近買進",
         "sell_status": "守穩防守價續抱",
-        "take_profit_price": 348.5,
+        "take_profit_price": 308.0,
         "stop_loss_price": 230.0,
-        "sell_note": "漲至 348.50 元停利 / 跌破 230.00 元停損"
+        "sell_note": "漲至 308.00 元停利 / 跌破 230.00 元停損"
       },
       "signals": [],
       "score": 1.0,
       "conf_stars": "⭐⭐",
       "conf_text": "觀望整理",
       "recommendation_reason": "技術指標平穩，處於常態波動區間",
-      "beginner_tip": "處於強勢多頭格局。近期可在回測月線 (252.30元) 附近分批佈局，守穩防守價 (230.00元) 續抱。",
+      "beginner_tip": "處於強勢多頭格局。近期可在回測月線 (251.62元) 附近分批佈局，守穩防守價 (230.00元) 續抱。",
       "trade_levels": {
         "breakout_entry": 269.5,
-        "pullback_entry": 252.3,
+        "pullback_entry": 251.62,
         "stop_loss": 230.0,
-        "take_profit": 348.5,
-        "upside_pct": 29.3
+        "take_profit": 308.0,
+        "upside_pct": 20.3
       },
       "history_kline": [
         {
@@ -13146,28 +13146,28 @@
         },
         {
           "time": "2026-12-03",
-          "open": 256.0,
-          "high": 270.0,
-          "low": 254.0,
-          "close": 269.5,
-          "volume": 17803438.0,
-          "ma20": 252.3,
-          "ma60": 249.85,
-          "macd_dif": 1.04,
-          "macd_signal": -0.36,
-          "macd_osc": 1.4
+          "open": 254.0,
+          "high": 256.5,
+          "low": 249.0,
+          "close": 256.0,
+          "volume": 35760886.0,
+          "ma20": 251.62,
+          "ma60": 249.62,
+          "macd_dif": -0.04,
+          "macd_signal": -0.58,
+          "macd_osc": 0.53
         }
       ],
       "signal_evaluation": {
-        "trade_win_rate": 33.3,
+        "trade_win_rate": 40.0,
         "trade_wins": 4,
-        "trade_losses": 8,
-        "trade_pending": 1,
+        "trade_losses": 6,
+        "trade_pending": 3,
         "neutral_accuracy": 0.0,
         "neutral_wins": 0,
         "neutral_losses": 1,
         "neutral_pending": 2,
-        "overall_accuracy": 30.8,
+        "overall_accuracy": 36.4,
         "evaluated_signals": [
           {
             "entry_date": "2026-10-30",
@@ -13214,12 +13214,12 @@
             "entry_price": 247.0,
             "take_profit_price": 227.24,
             "stop_loss_price": 259.35,
-            "status": "LOSS",
-            "reason": "STOP_LOSS",
-            "resolved_date": "2026-12-03",
-            "resolved_price": 259.35,
+            "status": "PENDING",
+            "reason": "PENDING_ACTIVE",
+            "resolved_date": null,
+            "resolved_price": null,
             "holding_bars": 10,
-            "return_pct": -5.0
+            "return_pct": -3.64
           },
           {
             "entry_date": "2026-11-24",
@@ -13240,12 +13240,12 @@
             "entry_price": 252.5,
             "take_profit_price": 232.3,
             "stop_loss_price": 265.12,
-            "status": "LOSS",
-            "reason": "STOP_LOSS",
-            "resolved_date": "2026-12-03",
-            "resolved_price": 265.12,
+            "status": "PENDING",
+            "reason": "PENDING_ACTIVE",
+            "resolved_date": null,
+            "resolved_price": null,
             "holding_bars": 6,
-            "return_pct": -5.0
+            "return_pct": -1.39
           },
           {
             "entry_date": "2026-11-30",
@@ -13271,7 +13271,7 @@
             "resolved_date": null,
             "resolved_price": null,
             "holding_bars": 2,
-            "return_pct": 6.1
+            "return_pct": 0.79
           }
         ]
       }
@@ -13282,67 +13282,67 @@
       "type": "stock",
       "market": "TW",
       "date": "2026-12-03",
-      "close": 58.3,
+      "close": 57.1,
       "prev_close": 57.1,
-      "change": 1.2,
-      "change_pct": 2.1,
-      "volume": 9642347.0,
-      "vol_ratio": 0.83,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "volume": 12788566.0,
+      "vol_ratio": 1.1,
       "pe_ratio": 7.12,
       "dividend_yield": 3.5,
       "pb_ratio": 0.58,
-      "ma5": 56.62,
-      "ma10": 55.9,
-      "ma20": 57.35,
-      "ma60": 59.78,
+      "ma5": 56.38,
+      "ma10": 55.78,
+      "ma20": 57.29,
+      "ma60": 59.76,
       "support_20": 52.1,
       "resistance_20": 63.4,
-      "kd_k": 68.5,
-      "kd_d": 52.4,
-      "rsi": 44.0,
-      "macd_dif": -1.02,
-      "macd_signal": -1.19,
-      "macd_osc": 0.17,
+      "kd_k": 63.2,
+      "kd_d": 50.6,
+      "rsi": 39.6,
+      "macd_dif": -1.11,
+      "macd_signal": -1.2,
+      "macd_osc": 0.09,
       "institutional_flows": {
         "market": "TW",
-        "foreign_net_lots": 1281,
-        "trust_net_lots": 868,
-        "dealer_net_lots": 482,
-        "total_net_lots": 2631,
-        "major_ratio_pct": 68.2,
-        "trend": "偏多",
-        "flow_summary": "外資與投信偏多買超，籌碼集中度提升，主力資金進駐護盤。"
+        "foreign_net_lots": -1969,
+        "trust_net_lots": -767,
+        "dealer_net_lots": -512,
+        "total_net_lots": -3248,
+        "major_ratio_pct": 65.0,
+        "trend": "偏空",
+        "flow_summary": "三大法人短線小幅調節，籌碼回檔沉澱，留意均線防守。"
       },
       "turnover_info": {
-        "turnover_yi": 5.59,
-        "rank": 196,
+        "turnover_yi": 7.3,
+        "rank": 191,
         "share_pct": 0.06
       },
       "action_plan": {
-        "verdict": "拉回低接",
-        "verdict_color": "indigo",
-        "can_buy": true,
-        "buy_status": "等拉回低接",
-        "buy_price": 57.35,
+        "verdict": "空手觀望",
+        "verdict_color": "slate",
+        "can_buy": false,
+        "buy_status": "暫時觀望",
+        "buy_price": 55.96,
         "breakout_buy_price": 63.4,
-        "buy_note": "回測 57.35 元附近買進",
-        "sell_status": "守穩防守價續抱",
-        "take_profit_price": 70.7,
+        "buy_note": "待重新站穩月線 57.29 元再進場",
+        "sell_status": "跌破 52.10 元停損出場",
+        "take_profit_price": 67.1,
         "stop_loss_price": 52.1,
-        "sell_note": "漲至 70.70 元停利 / 跌破 52.10 元停損"
+        "sell_note": "漲至 67.10 元停利 / 跌破 52.10 元停損"
       },
       "signals": [],
       "score": 1.0,
       "conf_stars": "⭐⭐",
       "conf_text": "觀望整理",
       "recommendation_reason": "技術指標平穩，處於常態波動區間",
-      "beginner_tip": "目前處於波段震盪盤整區間。高檔壓力位在 63.40元，低檔支撐在 52.10元。",
+      "beginner_tip": "短線跌破月線整理中。建議先以觀望為主，靜待股價重新站上 57.29 元或打出支撐再考慮進場。",
       "trade_levels": {
         "breakout_entry": 63.4,
-        "pullback_entry": 57.35,
+        "pullback_entry": 55.96,
         "stop_loss": 52.1,
-        "take_profit": 70.7,
-        "upside_pct": 21.3
+        "take_profit": 67.1,
+        "upside_pct": 17.5
       },
       "history_kline": [
         {
@@ -14114,29 +14114,42 @@
         },
         {
           "time": "2026-12-03",
-          "open": 57.0,
-          "high": 58.6,
-          "low": 57.0,
-          "close": 58.3,
-          "volume": 9642347.0,
-          "ma20": 57.35,
-          "ma60": 59.78,
-          "macd_dif": -1.02,
-          "macd_signal": -1.19,
-          "macd_osc": 0.17
+          "open": 56.6,
+          "high": 57.6,
+          "low": 56.6,
+          "close": 57.1,
+          "volume": 12788566.0,
+          "ma20": 57.29,
+          "ma60": 59.76,
+          "macd_dif": -1.11,
+          "macd_signal": -1.2,
+          "macd_osc": 0.09
         }
       ],
       "signal_evaluation": {
-        "trade_win_rate": 36.4,
+        "trade_win_rate": 40.0,
         "trade_wins": 4,
-        "trade_losses": 7,
+        "trade_losses": 6,
         "trade_pending": 1,
         "neutral_accuracy": 0.0,
         "neutral_wins": 0,
         "neutral_losses": 5,
         "neutral_pending": 1,
-        "overall_accuracy": 25.0,
+        "overall_accuracy": 26.7,
         "evaluated_signals": [
+          {
+            "entry_date": "2026-10-20",
+            "signal_type": "BULLISH",
+            "entry_price": 62.2,
+            "take_profit_price": 67.18,
+            "stop_loss_price": 59.09,
+            "status": "LOSS",
+            "reason": "STOP_LOSS",
+            "resolved_date": "2026-11-06",
+            "resolved_price": 59.09,
+            "holding_bars": 12,
+            "return_pct": -5.0
+          },
           {
             "entry_date": "2026-10-22",
             "signal_type": "NEUTRAL",
@@ -14208,12 +14221,12 @@
             "entry_price": 55.7,
             "take_profit_price": 51.24,
             "stop_loss_price": 58.49,
-            "status": "LOSS",
-            "reason": "STOP_LOSS",
-            "resolved_date": "2026-12-03",
-            "resolved_price": 58.49,
+            "status": "PENDING",
+            "reason": "PENDING_ACTIVE",
+            "resolved_date": null,
+            "resolved_price": null,
             "holding_bars": 3,
-            "return_pct": -5.01
+            "return_pct": -2.51
           },
           {
             "entry_date": "2026-12-02",
@@ -14227,19 +14240,6 @@
             "resolved_price": null,
             "holding_bars": 1,
             "return_pct": 0.0
-          },
-          {
-            "entry_date": "2026-12-03",
-            "signal_type": "BULLISH",
-            "entry_price": 58.3,
-            "take_profit_price": 62.96,
-            "stop_loss_price": 55.38,
-            "status": "PENDING",
-            "reason": "PENDING_ACTIVE",
-            "resolved_date": null,
-            "resolved_price": null,
-            "holding_bars": 0,
-            "return_pct": 0.0
           }
         ]
       }
@@ -14250,54 +14250,54 @@
       "type": "stock",
       "market": "TW",
       "date": "2026-12-03",
-      "close": 106.5,
+      "close": 105.0,
       "prev_close": 105.0,
-      "change": 1.5,
-      "change_pct": 1.43,
-      "volume": 44095762.0,
-      "vol_ratio": 1.43,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "volume": 14365935.0,
+      "vol_ratio": 0.47,
       "pe_ratio": 5.78,
       "dividend_yield": 2.86,
       "pb_ratio": 0.95,
-      "ma5": 101.7,
-      "ma10": 99.72,
-      "ma20": 103.96,
-      "ma60": 111.94,
+      "ma5": 101.4,
+      "ma10": 99.57,
+      "ma20": 103.88,
+      "ma60": 111.92,
       "support_20": 91.4,
       "resistance_20": 119.0,
-      "kd_k": 69.6,
-      "kd_d": 51.3,
-      "rsi": 48.9,
-      "macd_dif": -3.05,
-      "macd_signal": -3.73,
-      "macd_osc": 0.68,
+      "kd_k": 72.6,
+      "kd_d": 52.3,
+      "rsi": 47.1,
+      "macd_dif": -3.17,
+      "macd_signal": -3.75,
+      "macd_osc": 0.58,
       "institutional_flows": {
         "market": "TW",
-        "foreign_net_lots": 10089,
-        "trust_net_lots": 3969,
-        "dealer_net_lots": 2205,
-        "total_net_lots": 16263,
-        "major_ratio_pct": 67.1,
-        "trend": "偏多",
-        "flow_summary": "外資與投信偏多買超，籌碼集中度提升，主力資金進駐護盤。"
+        "foreign_net_lots": -945,
+        "trust_net_lots": -862,
+        "dealer_net_lots": -575,
+        "total_net_lots": -2382,
+        "major_ratio_pct": 65.0,
+        "trend": "中性",
+        "flow_summary": "三大法人多空互見，主力動向中性平衡，呈現震盪換手。"
       },
       "turnover_info": {
-        "turnover_yi": 46.59,
-        "rank": 49,
-        "share_pct": 0.48
+        "turnover_yi": 14.81,
+        "rank": 126,
+        "share_pct": 0.12
       },
       "action_plan": {
         "verdict": "拉回低接",
         "verdict_color": "indigo",
         "can_buy": true,
         "buy_status": "等拉回低接",
-        "buy_price": 103.96,
+        "buy_price": 103.88,
         "breakout_buy_price": 119.0,
-        "buy_note": "回測 103.96 元附近買進",
+        "buy_note": "回測 103.88 元附近買進",
         "sell_status": "守穩防守價續抱",
-        "take_profit_price": 136.7,
+        "take_profit_price": 132.2,
         "stop_loss_price": 91.4,
-        "sell_note": "漲至 136.70 元停利 / 跌破 91.40 元停損"
+        "sell_note": "漲至 132.20 元停利 / 跌破 91.40 元停損"
       },
       "signals": [],
       "score": 1.0,
@@ -14307,10 +14307,10 @@
       "beginner_tip": "目前處於波段震盪盤整區間。高檔壓力位在 119.00元，低檔支撐在 91.40元。",
       "trade_levels": {
         "breakout_entry": 119.0,
-        "pullback_entry": 103.96,
+        "pullback_entry": 103.88,
         "stop_loss": 91.4,
-        "take_profit": 136.7,
-        "upside_pct": 28.4
+        "take_profit": 132.2,
+        "upside_pct": 25.9
       },
       "history_kline": [
         {
@@ -15082,16 +15082,16 @@
         },
         {
           "time": "2026-12-03",
-          "open": 104.0,
-          "high": 108.0,
+          "open": 102.0,
+          "high": 105.0,
           "low": 101.0,
-          "close": 106.5,
-          "volume": 44095762.0,
-          "ma20": 103.96,
-          "ma60": 111.94,
-          "macd_dif": -3.05,
-          "macd_signal": -3.73,
-          "macd_osc": 0.68
+          "close": 105.0,
+          "volume": 14365935.0,
+          "ma20": 103.88,
+          "ma60": 111.92,
+          "macd_dif": -3.17,
+          "macd_signal": -3.75,
+          "macd_osc": 0.58
         }
       ],
       "signal_evaluation": {
@@ -15207,7 +15207,7 @@
             "resolved_date": null,
             "resolved_price": null,
             "holding_bars": 1,
-            "return_pct": 1.43
+            "return_pct": 0.0
           }
         ]
       }
@@ -15218,67 +15218,67 @@
       "type": "stock",
       "market": "TW",
       "date": "2026-12-03",
-      "close": 136.0,
+      "close": 138.0,
       "prev_close": 138.0,
-      "change": -2.0,
-      "change_pct": -1.45,
-      "volume": 22293890.0,
-      "vol_ratio": 0.9,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "volume": 16901946.0,
+      "vol_ratio": 0.68,
       "pe_ratio": 13.69,
       "dividend_yield": 3.08,
       "pb_ratio": 1.61,
-      "ma5": 139.1,
-      "ma10": 137.7,
-      "ma20": 145.55,
-      "ma60": 151.69,
+      "ma5": 139.5,
+      "ma10": 137.9,
+      "ma20": 145.65,
+      "ma60": 151.72,
       "support_20": 125.0,
       "resistance_20": 163.5,
-      "kd_k": 56.1,
-      "kd_d": 49.8,
-      "rsi": 31.4,
-      "macd_dif": -4.73,
-      "macd_signal": -4.11,
-      "macd_osc": -0.62,
+      "kd_k": 59.6,
+      "kd_d": 50.9,
+      "rsi": 32.3,
+      "macd_dif": -4.57,
+      "macd_signal": -4.08,
+      "macd_osc": -0.49,
       "institutional_flows": {
         "market": "TW",
-        "foreign_net_lots": -2809,
-        "trust_net_lots": -1338,
-        "dealer_net_lots": -892,
-        "total_net_lots": -5039,
-        "major_ratio_pct": 62.8,
+        "foreign_net_lots": -1609,
+        "trust_net_lots": -1014,
+        "dealer_net_lots": -676,
+        "total_net_lots": -3299,
+        "major_ratio_pct": 65.0,
         "trend": "偏空",
         "flow_summary": "三大法人短線小幅調節，籌碼回檔沉澱，留意均線防守。"
       },
       "turnover_info": {
-        "turnover_yi": 30.33,
-        "rank": 73,
-        "share_pct": 0.31
+        "turnover_yi": 23.48,
+        "rank": 93,
+        "share_pct": 0.2
       },
       "action_plan": {
         "verdict": "空手觀望",
         "verdict_color": "slate",
         "can_buy": false,
         "buy_status": "暫時觀望",
-        "buy_price": 133.28,
+        "buy_price": 135.24,
         "breakout_buy_price": 163.5,
-        "buy_note": "待重新站穩月線 145.55 元再進場",
+        "buy_note": "待重新站穩月線 145.65 元再進場",
         "sell_status": "跌破 125.00 元停損出場",
-        "take_profit_price": 158.0,
+        "take_profit_price": 164.0,
         "stop_loss_price": 125.0,
-        "sell_note": "漲至 158.00 元停利 / 跌破 125.00 元停損"
+        "sell_note": "漲至 164.00 元停利 / 跌破 125.00 元停損"
       },
       "signals": [],
       "score": 1.0,
       "conf_stars": "⭐⭐",
       "conf_text": "觀望整理",
       "recommendation_reason": "技術指標平穩，處於常態波動區間",
-      "beginner_tip": "短線跌破月線整理中。建議先以觀望為主，靜待股價重新站上 145.55 元或打出支撐再考慮進場。",
+      "beginner_tip": "短線跌破月線整理中。建議先以觀望為主，靜待股價重新站上 145.65 元或打出支撐再考慮進場。",
       "trade_levels": {
         "breakout_entry": 163.5,
-        "pullback_entry": 133.28,
+        "pullback_entry": 135.24,
         "stop_loss": 125.0,
-        "take_profit": 158.0,
-        "upside_pct": 16.2
+        "take_profit": 164.0,
+        "upside_pct": 18.8
       },
       "history_kline": [
         {
@@ -16050,16 +16050,16 @@
         },
         {
           "time": "2026-12-03",
-          "open": 138.0,
-          "high": 138.0,
-          "low": 133.0,
-          "close": 136.0,
-          "volume": 22293890.0,
-          "ma20": 145.55,
-          "ma60": 151.69,
-          "macd_dif": -4.73,
-          "macd_signal": -4.11,
-          "macd_osc": -0.62
+          "open": 140.0,
+          "high": 141.5,
+          "low": 137.5,
+          "close": 138.0,
+          "volume": 16901946.0,
+          "ma20": 145.65,
+          "ma60": 151.72,
+          "macd_dif": -4.57,
+          "macd_signal": -4.08,
+          "macd_osc": -0.49
         }
       ],
       "signal_evaluation": {
@@ -16175,7 +16175,7 @@
             "resolved_date": null,
             "resolved_price": null,
             "holding_bars": 3,
-            "return_pct": 3.55
+            "return_pct": 2.13
           }
         ]
       }
@@ -16186,67 +16186,67 @@
       "type": "stock",
       "market": "TW",
       "date": "2026-12-03",
-      "close": 100.5,
+      "close": 102.0,
       "prev_close": 102.0,
-      "change": -1.5,
-      "change_pct": -1.47,
-      "volume": 78094534.0,
-      "vol_ratio": 1.13,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "volume": 72810237.0,
+      "vol_ratio": 1.06,
       "pe_ratio": 11.97,
       "dividend_yield": 3.43,
       "pb_ratio": 1.45,
-      "ma5": 102.6,
-      "ma10": 101.44,
-      "ma20": 105.77,
-      "ma60": 110.35,
+      "ma5": 102.9,
+      "ma10": 101.59,
+      "ma20": 105.85,
+      "ma60": 110.37,
       "support_20": 91.5,
       "resistance_20": 115.5,
-      "kd_k": 60.4,
-      "kd_d": 55.0,
-      "rsi": 35.4,
-      "macd_dif": -2.72,
-      "macd_signal": -2.53,
-      "macd_osc": -0.19,
+      "kd_k": 63.7,
+      "kd_d": 56.1,
+      "rsi": 36.6,
+      "macd_dif": -2.6,
+      "macd_signal": -2.5,
+      "macd_osc": -0.1,
       "institutional_flows": {
         "market": "TW",
-        "foreign_net_lots": -12355,
-        "trust_net_lots": -4686,
-        "dealer_net_lots": -3124,
-        "total_net_lots": -20165,
-        "major_ratio_pct": 62.8,
+        "foreign_net_lots": -10805,
+        "trust_net_lots": -4369,
+        "dealer_net_lots": -2912,
+        "total_net_lots": -18086,
+        "major_ratio_pct": 65.0,
         "trend": "偏空",
         "flow_summary": "三大法人短線小幅調節，籌碼回檔沉澱，留意均線防守。"
       },
       "turnover_info": {
-        "turnover_yi": 77.9,
-        "rank": 26,
-        "share_pct": 0.81
+        "turnover_yi": 74.42,
+        "rank": 41,
+        "share_pct": 0.62
       },
       "action_plan": {
         "verdict": "空手觀望",
         "verdict_color": "slate",
         "can_buy": false,
         "buy_status": "暫時觀望",
-        "buy_price": 98.49,
+        "buy_price": 99.96,
         "breakout_buy_price": 115.5,
-        "buy_note": "待重新站穩月線 105.77 元再進場",
+        "buy_note": "待重新站穩月線 105.85 元再進場",
         "sell_status": "跌破 91.50 元停損出場",
-        "take_profit_price": 118.5,
+        "take_profit_price": 123.0,
         "stop_loss_price": 91.5,
-        "sell_note": "漲至 118.50 元停利 / 跌破 91.50 元停損"
+        "sell_note": "漲至 123.00 元停利 / 跌破 91.50 元停損"
       },
       "signals": [],
       "score": 1.0,
       "conf_stars": "⭐⭐",
       "conf_text": "觀望整理",
       "recommendation_reason": "技術指標平穩，處於常態波動區間",
-      "beginner_tip": "短線跌破月線整理中。建議先以觀望為主，靜待股價重新站上 105.77 元或打出支撐再考慮進場。",
+      "beginner_tip": "短線跌破月線整理中。建議先以觀望為主，靜待股價重新站上 105.85 元或打出支撐再考慮進場。",
       "trade_levels": {
         "breakout_entry": 115.5,
-        "pullback_entry": 98.49,
+        "pullback_entry": 99.96,
         "stop_loss": 91.5,
-        "take_profit": 118.5,
-        "upside_pct": 17.9
+        "take_profit": 123.0,
+        "upside_pct": 20.6
       },
       "history_kline": [
         {
@@ -17018,16 +17018,16 @@
         },
         {
           "time": "2026-12-03",
-          "open": 103.5,
-          "high": 103.5,
-          "low": 97.2,
-          "close": 100.5,
-          "volume": 78094534.0,
-          "ma20": 105.77,
-          "ma60": 110.35,
-          "macd_dif": -2.72,
-          "macd_signal": -2.53,
-          "macd_osc": -0.19
+          "open": 104.0,
+          "high": 104.5,
+          "low": 101.5,
+          "close": 102.0,
+          "volume": 72810237.0,
+          "ma20": 105.85,
+          "ma60": 110.37,
+          "macd_dif": -2.6,
+          "macd_signal": -2.5,
+          "macd_osc": -0.1
         }
       ],
       "signal_evaluation": {
@@ -17143,7 +17143,7 @@
             "resolved_date": null,
             "resolved_price": null,
             "holding_bars": 3,
-            "return_pct": 3.83
+            "return_pct": 2.39
           }
         ]
       }
@@ -17154,67 +17154,67 @@
       "type": "stock",
       "market": "TW",
       "date": "2026-12-03",
-      "close": 65.2,
+      "close": 66.5,
       "prev_close": 66.5,
-      "change": -1.3,
-      "change_pct": -1.95,
-      "volume": 93680813.0,
-      "vol_ratio": 1.34,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "volume": 61682516.0,
+      "vol_ratio": 0.88,
       "pe_ratio": 16.14,
       "dividend_yield": 3.76,
       "pb_ratio": 1.84,
-      "ma5": 67.42,
-      "ma10": 67.36,
-      "ma20": 71.31,
-      "ma60": 71.0,
+      "ma5": 67.68,
+      "ma10": 67.49,
+      "ma20": 71.38,
+      "ma60": 71.02,
       "support_20": 61.5,
       "resistance_20": 80.6,
-      "kd_k": 41.4,
-      "kd_d": 40.0,
-      "rsi": 29.6,
-      "macd_dif": -1.77,
-      "macd_signal": -1.05,
-      "macd_osc": -0.71,
+      "kd_k": 46.2,
+      "kd_d": 41.6,
+      "rsi": 30.8,
+      "macd_dif": -1.66,
+      "macd_signal": -1.03,
+      "macd_osc": -0.63,
       "institutional_flows": {
         "market": "TW",
-        "foreign_net_lots": -17575,
-        "trust_net_lots": -5621,
-        "dealer_net_lots": -3747,
-        "total_net_lots": -26943,
-        "major_ratio_pct": 62.1,
+        "foreign_net_lots": -7599,
+        "trust_net_lots": -3701,
+        "dealer_net_lots": -2467,
+        "total_net_lots": -13767,
+        "major_ratio_pct": 65.0,
         "trend": "偏空",
         "flow_summary": "三大法人短線小幅調節，籌碼回檔沉澱，留意均線防守。"
       },
       "turnover_info": {
-        "turnover_yi": 60.71,
-        "rank": 37,
-        "share_pct": 0.63
+        "turnover_yi": 41.55,
+        "rank": 62,
+        "share_pct": 0.35
       },
       "action_plan": {
-        "verdict": "建議停損/避開",
-        "verdict_color": "rose",
+        "verdict": "空手觀望",
+        "verdict_color": "slate",
         "can_buy": false,
-        "buy_status": "不建議買進",
-        "buy_price": 63.9,
+        "buy_status": "暫時觀望",
+        "buy_price": 65.17,
         "breakout_buy_price": 80.6,
-        "buy_note": "空頭弱勢，未站回 71.31 元前避開",
-        "sell_status": "破線建議停損或減碼",
-        "take_profit_price": 72.6,
+        "buy_note": "待重新站穩月線 71.38 元再進場",
+        "sell_status": "跌破 61.50 元停損出場",
+        "take_profit_price": 76.5,
         "stop_loss_price": 61.5,
-        "sell_note": "漲至 72.60 元停利 / 跌破 61.50 元停損"
+        "sell_note": "漲至 76.50 元停利 / 跌破 61.50 元停損"
       },
       "signals": [],
       "score": 1.0,
       "conf_stars": "⭐⭐",
       "conf_text": "觀望整理",
       "recommendation_reason": "技術指標平穩，處於常態波動區間",
-      "beginner_tip": "短線跌破月線整理中。建議先以觀望為主，靜待股價重新站上 71.31 元或打出支撐再考慮進場。",
+      "beginner_tip": "短線跌破月線整理中。建議先以觀望為主，靜待股價重新站上 71.38 元或打出支撐再考慮進場。",
       "trade_levels": {
         "breakout_entry": 80.6,
-        "pullback_entry": 63.9,
+        "pullback_entry": 65.17,
         "stop_loss": 61.5,
-        "take_profit": 72.6,
-        "upside_pct": 11.3
+        "take_profit": 76.5,
+        "upside_pct": 15.0
       },
       "history_kline": [
         {
@@ -17986,16 +17986,16 @@
         },
         {
           "time": "2026-12-03",
-          "open": 64.7,
-          "high": 65.9,
-          "low": 63.9,
-          "close": 65.2,
-          "volume": 93680813.0,
-          "ma20": 71.31,
-          "ma60": 71.0,
-          "macd_dif": -1.77,
-          "macd_signal": -1.05,
-          "macd_osc": -0.71
+          "open": 68.2,
+          "high": 69.1,
+          "low": 66.5,
+          "close": 66.5,
+          "volume": 61682516.0,
+          "ma20": 71.38,
+          "ma60": 71.02,
+          "macd_dif": -1.66,
+          "macd_signal": -1.03,
+          "macd_osc": -0.63
         }
       ],
       "signal_evaluation": {
@@ -18111,7 +18111,7 @@
             "resolved_date": null,
             "resolved_price": null,
             "holding_bars": 3,
-            "return_pct": 5.23
+            "return_pct": 3.34
           }
         ]
       }
@@ -18122,67 +18122,67 @@
       "type": "stock",
       "market": "TW",
       "date": "2026-12-03",
-      "close": 48.0,
+      "close": 49.0,
       "prev_close": 49.0,
-      "change": -1.0,
-      "change_pct": -2.04,
-      "volume": 53413866.0,
-      "vol_ratio": 0.56,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "volume": 80837560.0,
+      "vol_ratio": 0.85,
       "pe_ratio": 18.35,
       "dividend_yield": 3.57,
       "pb_ratio": 1.78,
-      "ma5": 48.36,
-      "ma10": 49.66,
-      "ma20": 51.75,
-      "ma60": 51.71,
+      "ma5": 48.56,
+      "ma10": 49.76,
+      "ma20": 51.8,
+      "ma60": 51.73,
       "support_20": 47.05,
       "resistance_20": 56.5,
-      "kd_k": 17.4,
-      "kd_d": 19.3,
-      "rsi": 35.2,
-      "macd_dif": -1.23,
-      "macd_signal": -0.71,
-      "macd_osc": -0.52,
+      "kd_k": 21.6,
+      "kd_d": 20.7,
+      "rsi": 36.7,
+      "macd_dif": -1.15,
+      "macd_signal": -0.7,
+      "macd_osc": -0.46,
       "institutional_flows": {
         "market": "TW",
-        "foreign_net_lots": -4188,
-        "trust_net_lots": -3205,
-        "dealer_net_lots": -2137,
-        "total_net_lots": -9530,
-        "major_ratio_pct": 61.9,
+        "foreign_net_lots": -9620,
+        "trust_net_lots": -4850,
+        "dealer_net_lots": -3234,
+        "total_net_lots": -17704,
+        "major_ratio_pct": 65.0,
         "trend": "偏空",
         "flow_summary": "三大法人短線小幅調節，籌碼回檔沉澱，留意均線防守。"
       },
       "turnover_info": {
-        "turnover_yi": 25.87,
-        "rank": 80,
-        "share_pct": 0.27
+        "turnover_yi": 40.31,
+        "rank": 67,
+        "share_pct": 0.33
       },
       "action_plan": {
-        "verdict": "建議停損/避開",
-        "verdict_color": "rose",
+        "verdict": "空手觀望",
+        "verdict_color": "slate",
         "can_buy": false,
-        "buy_status": "不建議買進",
-        "buy_price": 47.04,
+        "buy_status": "暫時觀望",
+        "buy_price": 48.02,
         "breakout_buy_price": 56.5,
-        "buy_note": "空頭弱勢，未站回 51.75 元前避開",
-        "sell_status": "破線建議停損或減碼",
-        "take_profit_price": 50.88,
+        "buy_note": "待重新站穩月線 51.80 元再進場",
+        "sell_status": "跌破 47.05 元停損出場",
+        "take_profit_price": 52.9,
         "stop_loss_price": 47.05,
-        "sell_note": "漲至 50.88 元停利 / 跌破 47.05 元停損"
+        "sell_note": "漲至 52.90 元停利 / 跌破 47.05 元停損"
       },
       "signals": [],
       "score": 1.0,
       "conf_stars": "⭐⭐",
       "conf_text": "觀望整理",
       "recommendation_reason": "技術指標平穩，處於常態波動區間",
-      "beginner_tip": "短線跌破月線整理中。建議先以觀望為主，靜待股價重新站上 51.75 元或打出支撐再考慮進場。",
+      "beginner_tip": "短線跌破月線整理中。建議先以觀望為主，靜待股價重新站上 51.80 元或打出支撐再考慮進場。",
       "trade_levels": {
         "breakout_entry": 56.5,
-        "pullback_entry": 47.04,
+        "pullback_entry": 48.02,
         "stop_loss": 47.05,
-        "take_profit": 50.88,
-        "upside_pct": 6.0
+        "take_profit": 52.9,
+        "upside_pct": 8.0
       },
       "history_kline": [
         {
@@ -18954,16 +18954,16 @@
         },
         {
           "time": "2026-12-03",
-          "open": 49.0,
-          "high": 49.3,
-          "low": 47.7,
-          "close": 48.0,
-          "volume": 53413866.0,
-          "ma20": 51.75,
-          "ma60": 51.71,
-          "macd_dif": -1.23,
-          "macd_signal": -0.71,
-          "macd_osc": -0.52
+          "open": 49.8,
+          "high": 50.7,
+          "low": 49.0,
+          "close": 49.0,
+          "volume": 80837560.0,
+          "ma20": 51.8,
+          "ma60": 51.73,
+          "macd_dif": -1.15,
+          "macd_signal": -0.7,
+          "macd_osc": -0.46
         }
       ],
       "signal_evaluation": {
@@ -19066,7 +19066,7 @@
             "resolved_date": null,
             "resolved_price": null,
             "holding_bars": 6,
-            "return_pct": 3.42
+            "return_pct": 1.41
           },
           {
             "entry_date": "2026-11-30",
@@ -19094,8 +19094,8 @@
       "prev_close": 39.1,
       "change": 0.0,
       "change_pct": 0.0,
-      "volume": 30631639.0,
-      "vol_ratio": 0.78,
+      "volume": 26187345.0,
+      "vol_ratio": 0.67,
       "pe_ratio": 17.0,
       "dividend_yield": 3.58,
       "pb_ratio": 1.99,
@@ -19113,18 +19113,18 @@
       "macd_osc": -0.32,
       "institutional_flows": {
         "market": "TW",
-        "foreign_net_lots": -3345,
-        "trust_net_lots": -1838,
-        "dealer_net_lots": -1225,
-        "total_net_lots": -6408,
+        "foreign_net_lots": -2456,
+        "trust_net_lots": -1571,
+        "dealer_net_lots": -1047,
+        "total_net_lots": -5074,
         "major_ratio_pct": 65.0,
         "trend": "偏空",
         "flow_summary": "三大法人短線小幅調節，籌碼回檔沉澱，留意均線防守。"
       },
       "turnover_info": {
-        "turnover_yi": 11.9,
-        "rank": 137,
-        "share_pct": 0.12
+        "turnover_yi": 10.22,
+        "rank": 166,
+        "share_pct": 0.08
       },
       "action_plan": {
         "verdict": "空手觀望",
@@ -19922,11 +19922,11 @@
         },
         {
           "time": "2026-12-03",
-          "open": 38.95,
-          "high": 39.25,
-          "low": 38.0,
+          "open": 39.25,
+          "high": 39.4,
+          "low": 38.65,
           "close": 39.1,
-          "volume": 30631639.0,
+          "volume": 26187345.0,
           "ma20": 42.88,
           "ma60": 45.52,
           "macd_dif": -2.15,
@@ -20062,8 +20062,8 @@
       "prev_close": 37.9,
       "change": 0.0,
       "change_pct": 0.0,
-      "volume": 83330987.0,
-      "vol_ratio": 0.78,
+      "volume": 106560607.0,
+      "vol_ratio": 1.0,
       "pe_ratio": 17.31,
       "dividend_yield": 3.43,
       "pb_ratio": 1.76,
@@ -20081,18 +20081,18 @@
       "macd_osc": -0.25,
       "institutional_flows": {
         "market": "TW",
-        "foreign_net_lots": -9100,
-        "trust_net_lots": -5000,
-        "dealer_net_lots": -3333,
-        "total_net_lots": -17433,
+        "foreign_net_lots": -14918,
+        "trust_net_lots": -6394,
+        "dealer_net_lots": -4262,
+        "total_net_lots": -25574,
         "major_ratio_pct": 65.0,
         "trend": "偏空",
         "flow_summary": "三大法人短線小幅調節，籌碼回檔沉澱，留意均線防守。"
       },
       "turnover_info": {
-        "turnover_yi": 31.91,
-        "rank": 69,
-        "share_pct": 0.33
+        "turnover_yi": 41.14,
+        "rank": 63,
+        "share_pct": 0.34
       },
       "action_plan": {
         "verdict": "空手觀望",
@@ -20890,11 +20890,11 @@
         },
         {
           "time": "2026-12-03",
-          "open": 37.6,
-          "high": 39.0,
-          "low": 37.25,
+          "open": 38.4,
+          "high": 39.6,
+          "low": 37.75,
           "close": 37.9,
-          "volume": 83330987.0,
+          "volume": 106560607.0,
           "ma20": 39.53,
           "ma60": 40.1,
           "macd_dif": -1.13,
@@ -21026,67 +21026,67 @@
       "type": "stock",
       "market": "TW",
       "date": "2026-12-03",
-      "close": 17.65,
+      "close": 17.45,
       "prev_close": 17.45,
-      "change": 0.2,
-      "change_pct": 1.15,
-      "volume": 16746121.0,
-      "vol_ratio": 0.44,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "volume": 34323033.0,
+      "vol_ratio": 0.9,
       "pe_ratio": 436.25,
       "dividend_yield": 0.86,
       "pb_ratio": 0.88,
-      "ma5": 17.71,
-      "ma10": 17.45,
-      "ma20": 17.88,
+      "ma5": 17.67,
+      "ma10": 17.43,
+      "ma20": 17.87,
       "ma60": 18.7,
       "support_20": 16.85,
       "resistance_20": 19.7,
-      "kd_k": 47.7,
-      "kd_d": 42.3,
-      "rsi": 43.1,
-      "macd_dif": -0.36,
+      "kd_k": 43.6,
+      "kd_d": 40.9,
+      "rsi": 41.0,
+      "macd_dif": -0.37,
       "macd_signal": -0.4,
-      "macd_osc": 0.04,
+      "macd_osc": 0.03,
       "institutional_flows": {
         "market": "TW",
-        "foreign_net_lots": 1179,
-        "trust_net_lots": 1507,
-        "dealer_net_lots": 837,
-        "total_net_lots": 3523,
-        "major_ratio_pct": 66.7,
-        "trend": "中性",
-        "flow_summary": "三大法人多空互見，主力動向中性平衡，呈現震盪換手。"
+        "foreign_net_lots": -4325,
+        "trust_net_lots": -2059,
+        "dealer_net_lots": -1373,
+        "total_net_lots": -7757,
+        "major_ratio_pct": 65.0,
+        "trend": "偏空",
+        "flow_summary": "三大法人短線小幅調節，籌碼回檔沉澱，留意均線防守。"
       },
       "turnover_info": {
-        "turnover_yi": 2.94,
-        "rank": 282,
-        "share_pct": 0.03
+        "turnover_yi": 6.03,
+        "rank": 217,
+        "share_pct": 0.05
       },
       "action_plan": {
         "verdict": "空手觀望",
         "verdict_color": "slate",
         "can_buy": false,
         "buy_status": "暫時觀望",
-        "buy_price": 17.3,
+        "buy_price": 17.1,
         "breakout_buy_price": 19.7,
-        "buy_note": "待重新站穩月線 17.88 元再進場",
+        "buy_note": "待重新站穩月線 17.87 元再進場",
         "sell_status": "跌破 16.85 元停損出場",
-        "take_profit_price": 19.25,
+        "take_profit_price": 18.65,
         "stop_loss_price": 16.85,
-        "sell_note": "漲至 19.25 元停利 / 跌破 16.85 元停損"
+        "sell_note": "漲至 18.65 元停利 / 跌破 16.85 元停損"
       },
       "signals": [],
       "score": 1.0,
       "conf_stars": "⭐⭐",
       "conf_text": "觀望整理",
       "recommendation_reason": "技術指標平穩，處於常態波動區間",
-      "beginner_tip": "短線跌破月線整理中。建議先以觀望為主，靜待股價重新站上 17.88 元或打出支撐再考慮進場。",
+      "beginner_tip": "短線跌破月線整理中。建議先以觀望為主，靜待股價重新站上 17.87 元或打出支撐再考慮進場。",
       "trade_levels": {
         "breakout_entry": 19.7,
-        "pullback_entry": 17.3,
+        "pullback_entry": 17.1,
         "stop_loss": 16.85,
-        "take_profit": 19.25,
-        "upside_pct": 9.1
+        "take_profit": 18.65,
+        "upside_pct": 6.9
       },
       "history_kline": [
         {
@@ -21858,16 +21858,16 @@
         },
         {
           "time": "2026-12-03",
-          "open": 17.4,
-          "high": 17.7,
-          "low": 17.4,
-          "close": 17.65,
-          "volume": 16746121.0,
-          "ma20": 17.88,
+          "open": 17.75,
+          "high": 17.85,
+          "low": 17.45,
+          "close": 17.45,
+          "volume": 34323033.0,
+          "ma20": 17.87,
           "ma60": 18.7,
-          "macd_dif": -0.36,
+          "macd_dif": -0.37,
           "macd_signal": -0.4,
-          "macd_osc": 0.04
+          "macd_osc": 0.03
         }
       ],
       "signal_evaluation": {
@@ -21957,7 +21957,7 @@
             "resolved_date": null,
             "resolved_price": null,
             "holding_bars": 10,
-            "return_pct": -0.28
+            "return_pct": 0.85
           },
           {
             "entry_date": "2026-11-30",
@@ -21994,54 +21994,54 @@
       "type": "stock",
       "market": "TW",
       "date": "2026-12-03",
-      "close": 25.0,
+      "close": 25.05,
       "prev_close": 25.05,
-      "change": -0.05,
-      "change_pct": -0.2,
-      "volume": 11009284.0,
-      "vol_ratio": 0.63,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "volume": 18808482.0,
+      "vol_ratio": 1.07,
       "pe_ratio": 71.57,
       "dividend_yield": 3.19,
       "pb_ratio": 0.8,
-      "ma5": 25.19,
-      "ma10": 24.92,
+      "ma5": 25.2,
+      "ma10": 24.93,
       "ma20": 25.86,
       "ma60": 25.97,
       "support_20": 24.0,
       "resistance_20": 28.3,
-      "kd_k": 45.9,
-      "kd_d": 38.8,
-      "rsi": 32.1,
+      "kd_k": 46.7,
+      "kd_d": 39.1,
+      "rsi": 32.3,
       "macd_dif": -0.47,
       "macd_signal": -0.4,
       "macd_osc": -0.07,
       "institutional_flows": {
         "market": "TW",
-        "foreign_net_lots": -971,
-        "trust_net_lots": -661,
-        "dealer_net_lots": -440,
-        "total_net_lots": -2072,
-        "major_ratio_pct": 64.7,
+        "foreign_net_lots": -2818,
+        "trust_net_lots": -1129,
+        "dealer_net_lots": -752,
+        "total_net_lots": -4699,
+        "major_ratio_pct": 65.0,
         "trend": "偏空",
         "flow_summary": "三大法人短線小幅調節，籌碼回檔沉澱，留意均線防守。"
       },
       "turnover_info": {
-        "turnover_yi": 2.75,
-        "rank": 294,
-        "share_pct": 0.03
+        "turnover_yi": 4.71,
+        "rank": 239,
+        "share_pct": 0.04
       },
       "action_plan": {
         "verdict": "空手觀望",
         "verdict_color": "slate",
         "can_buy": false,
         "buy_status": "暫時觀望",
-        "buy_price": 24.5,
+        "buy_price": 24.55,
         "breakout_buy_price": 28.3,
         "buy_note": "待重新站穩月線 25.86 元再進場",
         "sell_status": "跌破 24.00 元停損出場",
-        "take_profit_price": 27.0,
+        "take_profit_price": 27.15,
         "stop_loss_price": 24.0,
-        "sell_note": "漲至 27.00 元停利 / 跌破 24.00 元停損"
+        "sell_note": "漲至 27.15 元停利 / 跌破 24.00 元停損"
       },
       "signals": [],
       "score": 1.0,
@@ -22051,10 +22051,10 @@
       "beginner_tip": "短線跌破月線整理中。建議先以觀望為主，靜待股價重新站上 25.86 元或打出支撐再考慮進場。",
       "trade_levels": {
         "breakout_entry": 28.3,
-        "pullback_entry": 24.5,
+        "pullback_entry": 24.55,
         "stop_loss": 24.0,
-        "take_profit": 27.0,
-        "upside_pct": 8.0
+        "take_profit": 27.15,
+        "upside_pct": 8.4
       },
       "history_kline": [
         {
@@ -22826,11 +22826,11 @@
         },
         {
           "time": "2026-12-03",
-          "open": 25.0,
-          "high": 25.1,
+          "open": 25.3,
+          "high": 25.5,
           "low": 24.8,
-          "close": 25.0,
-          "volume": 11009284.0,
+          "close": 25.05,
+          "volume": 18808482.0,
           "ma20": 25.86,
           "ma60": 25.97,
           "macd_dif": -0.47,
@@ -22938,7 +22938,7 @@
             "resolved_date": null,
             "resolved_price": null,
             "holding_bars": 10,
-            "return_pct": 2.53
+            "return_pct": 2.34
           },
           {
             "entry_date": "2026-11-30",
@@ -22951,7 +22951,7 @@
             "resolved_date": null,
             "resolved_price": null,
             "holding_bars": 3,
-            "return_pct": 2.15
+            "return_pct": 1.96
           }
         ]
       }
@@ -22962,67 +22962,67 @@
       "type": "stock",
       "market": "TW",
       "date": "2026-12-03",
-      "close": 76.7,
+      "close": 75.8,
       "prev_close": 75.8,
-      "change": 0.9,
-      "change_pct": 1.19,
-      "volume": 6241871.0,
-      "vol_ratio": 0.32,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "volume": 10539629.0,
+      "vol_ratio": 0.54,
       "pe_ratio": 17.96,
       "dividend_yield": 3.96,
       "pb_ratio": 2.98,
-      "ma5": 77.14,
-      "ma10": 77.08,
-      "ma20": 77.4,
-      "ma60": 76.99,
+      "ma5": 76.96,
+      "ma10": 76.99,
+      "ma20": 77.36,
+      "ma60": 76.98,
       "support_20": 74.2,
       "resistance_20": 82.6,
-      "kd_k": 39.4,
-      "kd_d": 45.1,
-      "rsi": 43.7,
-      "macd_dif": -0.24,
-      "macd_signal": -0.07,
-      "macd_osc": -0.18,
+      "kd_k": 31.8,
+      "kd_d": 42.6,
+      "rsi": 39.5,
+      "macd_dif": -0.32,
+      "macd_signal": -0.08,
+      "macd_osc": -0.23,
       "institutional_flows": {
         "market": "TW",
-        "foreign_net_lots": 320,
-        "trust_net_lots": 562,
-        "dealer_net_lots": 312,
-        "total_net_lots": 1194,
-        "major_ratio_pct": 66.8,
-        "trend": "中性",
-        "flow_summary": "三大法人多空互見，主力動向中性平衡，呈現震盪換手。"
+        "foreign_net_lots": -797,
+        "trust_net_lots": -632,
+        "dealer_net_lots": -422,
+        "total_net_lots": -1851,
+        "major_ratio_pct": 65.0,
+        "trend": "偏空",
+        "flow_summary": "三大法人短線小幅調節，籌碼回檔沉澱，留意均線防守。"
       },
       "turnover_info": {
-        "turnover_yi": 4.76,
-        "rank": 217,
-        "share_pct": 0.05
+        "turnover_yi": 8.07,
+        "rank": 181,
+        "share_pct": 0.07
       },
       "action_plan": {
         "verdict": "空手觀望",
         "verdict_color": "slate",
         "can_buy": false,
         "buy_status": "暫時觀望",
-        "buy_price": 75.17,
+        "buy_price": 74.28,
         "breakout_buy_price": 82.6,
-        "buy_note": "待重新站穩月線 77.40 元再進場",
+        "buy_note": "待重新站穩月線 77.36 元再進場",
         "sell_status": "跌破 74.20 元停損出場",
-        "take_profit_price": 81.7,
+        "take_profit_price": 80.35,
         "stop_loss_price": 74.2,
-        "sell_note": "漲至 81.70 元停利 / 跌破 74.20 元停損"
+        "sell_note": "漲至 80.35 元停利 / 跌破 74.20 元停損"
       },
       "signals": [],
       "score": 1.0,
       "conf_stars": "⭐⭐",
       "conf_text": "觀望整理",
       "recommendation_reason": "技術指標平穩，處於常態波動區間",
-      "beginner_tip": "短線跌破月線整理中。建議先以觀望為主，靜待股價重新站上 77.40 元或打出支撐再考慮進場。",
+      "beginner_tip": "短線跌破月線整理中。建議先以觀望為主，靜待股價重新站上 77.36 元或打出支撐再考慮進場。",
       "trade_levels": {
         "breakout_entry": 82.6,
-        "pullback_entry": 75.17,
+        "pullback_entry": 74.28,
         "stop_loss": 74.2,
-        "take_profit": 81.7,
-        "upside_pct": 6.5
+        "take_profit": 80.35,
+        "upside_pct": 6.0
       },
       "history_kline": [
         {
@@ -23794,16 +23794,16 @@
         },
         {
           "time": "2026-12-03",
-          "open": 75.6,
-          "high": 76.8,
-          "low": 75.2,
-          "close": 76.7,
-          "volume": 6241871.0,
-          "ma20": 77.4,
-          "ma60": 76.99,
-          "macd_dif": -0.24,
-          "macd_signal": -0.07,
-          "macd_osc": -0.18
+          "open": 78.3,
+          "high": 78.3,
+          "low": 75.6,
+          "close": 75.8,
+          "volume": 10539629.0,
+          "ma20": 77.36,
+          "ma60": 76.98,
+          "macd_dif": -0.32,
+          "macd_signal": -0.08,
+          "macd_osc": -0.23
         }
       ],
       "signal_evaluation": {
@@ -23867,7 +23867,7 @@
             "resolved_date": null,
             "resolved_price": null,
             "holding_bars": 11,
-            "return_pct": 2.66
+            "return_pct": 3.81
           },
           {
             "entry_date": "2026-11-19",
@@ -23880,7 +23880,7 @@
             "resolved_date": null,
             "resolved_price": null,
             "holding_bars": 10,
-            "return_pct": 2.54
+            "return_pct": 3.68
           },
           {
             "entry_date": "2026-11-25",
@@ -23906,7 +23906,7 @@
             "resolved_date": null,
             "resolved_price": null,
             "holding_bars": 4,
-            "return_pct": 1.54
+            "return_pct": 2.7
           },
           {
             "entry_date": "2026-11-30",
@@ -23919,7 +23919,7 @@
             "resolved_date": null,
             "resolved_price": null,
             "holding_bars": 3,
-            "return_pct": 1.16
+            "return_pct": 2.32
           }
         ]
       }
@@ -23930,66 +23930,66 @@
       "type": "stock",
       "market": "TW",
       "date": "2026-12-03",
-      "close": 159.5,
+      "close": 161.0,
       "prev_close": 161.0,
-      "change": -1.5,
-      "change_pct": -0.93,
-      "volume": 19103205.0,
-      "vol_ratio": 0.44,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "volume": 24804418.0,
+      "vol_ratio": 0.57,
       "pe_ratio": 29.54,
       "dividend_yield": 3.23,
       "pb_ratio": 3.3,
-      "ma5": 162.7,
-      "ma10": 163.5,
-      "ma20": 163.18,
-      "ma60": 153.72,
+      "ma5": 163.0,
+      "ma10": 163.65,
+      "ma20": 163.25,
+      "ma60": 153.75,
       "support_20": 156.5,
       "resistance_20": 171.0,
-      "kd_k": 25.0,
-      "kd_d": 35.9,
-      "rsi": 36.6,
-      "macd_dif": 1.63,
-      "macd_signal": 2.63,
-      "macd_osc": -1.0,
+      "kd_k": 21.5,
+      "kd_d": 34.7,
+      "rsi": 39.5,
+      "macd_dif": 1.75,
+      "macd_signal": 2.66,
+      "macd_osc": -0.9,
       "institutional_flows": {
         "market": "TW",
-        "foreign_net_lots": -1177,
-        "trust_net_lots": -1146,
-        "dealer_net_lots": -764,
-        "total_net_lots": -3087,
-        "major_ratio_pct": 63.6,
+        "foreign_net_lots": -1979,
+        "trust_net_lots": -1488,
+        "dealer_net_lots": -992,
+        "total_net_lots": -4459,
+        "major_ratio_pct": 65.0,
         "trend": "偏空",
         "flow_summary": "三大法人短線小幅調節，籌碼回檔沉澱，留意均線防守。"
       },
       "turnover_info": {
-        "turnover_yi": 30.38,
-        "rank": 71,
-        "share_pct": 0.31
+        "turnover_yi": 40.1,
+        "rank": 68,
+        "share_pct": 0.33
       },
       "action_plan": {
         "verdict": "空手觀望",
         "verdict_color": "slate",
         "can_buy": false,
         "buy_status": "暫時觀望",
-        "buy_price": 156.31,
+        "buy_price": 157.78,
         "breakout_buy_price": 171.0,
-        "buy_note": "待重新站穩月線 163.18 元再進場",
+        "buy_note": "待重新站穩月線 163.25 元再進場",
         "sell_status": "跌破 156.50 元停損出場",
-        "take_profit_price": 169.07,
+        "take_profit_price": 170.66,
         "stop_loss_price": 156.5,
-        "sell_note": "漲至 169.07 元停利 / 跌破 156.50 元停損"
+        "sell_note": "漲至 170.66 元停利 / 跌破 156.50 元停損"
       },
       "signals": [],
       "score": 1.0,
       "conf_stars": "⭐⭐",
       "conf_text": "觀望整理",
       "recommendation_reason": "技術指標平穩，處於常態波動區間",
-      "beginner_tip": "短線跌破月線整理中。建議先以觀望為主，靜待股價重新站上 163.18 元或打出支撐再考慮進場。",
+      "beginner_tip": "短線跌破月線整理中。建議先以觀望為主，靜待股價重新站上 163.25 元或打出支撐再考慮進場。",
       "trade_levels": {
         "breakout_entry": 171.0,
-        "pullback_entry": 156.31,
+        "pullback_entry": 157.78,
         "stop_loss": 156.5,
-        "take_profit": 169.07,
+        "take_profit": 170.66,
         "upside_pct": 6.0
       },
       "history_kline": [
@@ -24762,16 +24762,16 @@
         },
         {
           "time": "2026-12-03",
-          "open": 161.0,
-          "high": 162.0,
-          "low": 157.5,
-          "close": 159.5,
-          "volume": 19103205.0,
-          "ma20": 163.18,
-          "ma60": 153.72,
-          "macd_dif": 1.63,
-          "macd_signal": 2.63,
-          "macd_osc": -1.0
+          "open": 162.5,
+          "high": 163.5,
+          "low": 160.5,
+          "close": 161.0,
+          "volume": 24804418.0,
+          "ma20": 163.25,
+          "ma60": 153.75,
+          "macd_dif": 1.75,
+          "macd_signal": 2.66,
+          "macd_osc": -0.9
         }
       ],
       "signal_evaluation": {
@@ -24835,7 +24835,7 @@
             "resolved_date": null,
             "resolved_price": null,
             "holding_bars": 24,
-            "return_pct": -0.31
+            "return_pct": 0.62
           },
           {
             "entry_date": "2026-11-10",
@@ -24887,7 +24887,7 @@
             "resolved_date": null,
             "resolved_price": null,
             "holding_bars": 2,
-            "return_pct": 1.85
+            "return_pct": 0.92
           }
         ]
       }
@@ -25866,54 +25866,54 @@
       "type": "etf",
       "market": "TW",
       "date": "2026-12-03",
-      "close": 99.2,
+      "close": 97.3,
       "prev_close": 97.3,
-      "change": 1.9,
-      "change_pct": 1.95,
-      "volume": 94145212.0,
-      "vol_ratio": 0.58,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "volume": 133826602.0,
+      "vol_ratio": 0.82,
       "pe_ratio": null,
       "dividend_yield": 3.85,
       "pb_ratio": null,
-      "ma5": 96.74,
-      "ma10": 93.4,
-      "ma20": 95.25,
-      "ma60": 104.57,
+      "ma5": 96.36,
+      "ma10": 93.21,
+      "ma20": 95.16,
+      "ma60": 104.54,
       "support_20": 83.5,
       "resistance_20": 104.4,
-      "kd_k": 81.9,
-      "kd_d": 69.1,
-      "rsi": 46.4,
-      "macd_dif": -1.91,
-      "macd_signal": -3.11,
-      "macd_osc": 1.21,
+      "kd_k": 78.1,
+      "kd_d": 67.8,
+      "rsi": 44.1,
+      "macd_dif": -2.06,
+      "macd_signal": -3.14,
+      "macd_osc": 1.09,
       "institutional_flows": {
         "market": "TW",
-        "foreign_net_lots": 8737,
-        "trust_net_lots": 8473,
-        "dealer_net_lots": 4707,
-        "total_net_lots": 21917,
-        "major_ratio_pct": 67.9,
-        "trend": "偏多",
-        "flow_summary": "外資與投信偏多買超，籌碼集中度提升，主力資金進駐護盤。"
+        "foreign_net_lots": -15363,
+        "trust_net_lots": -8030,
+        "dealer_net_lots": -5353,
+        "total_net_lots": -28746,
+        "major_ratio_pct": 65.0,
+        "trend": "中性",
+        "flow_summary": "三大法人多空互見，主力動向中性平衡，呈現震盪換手。"
       },
       "turnover_info": {
-        "turnover_yi": 92.9,
-        "rank": 25,
-        "share_pct": 0.96
+        "turnover_yi": 131.36,
+        "rank": 19,
+        "share_pct": 1.09
       },
       "action_plan": {
         "verdict": "拉回低接",
         "verdict_color": "indigo",
         "can_buy": true,
         "buy_status": "等拉回低接",
-        "buy_price": 95.25,
+        "buy_price": 95.16,
         "breakout_buy_price": 104.4,
-        "buy_note": "回測 95.25 元附近買進",
+        "buy_note": "回測 95.16 元附近買進",
         "sell_status": "守穩防守價續抱",
-        "take_profit_price": 130.6,
+        "take_profit_price": 124.9,
         "stop_loss_price": 83.5,
-        "sell_note": "漲至 130.60 元停利 / 跌破 83.50 元停損"
+        "sell_note": "漲至 124.90 元停利 / 跌破 83.50 元停損"
       },
       "signals": [],
       "score": 1.0,
@@ -25923,10 +25923,10 @@
       "beginner_tip": "目前處於波段震盪盤整區間。高檔壓力位在 104.40元，低檔支撐在 83.50元。",
       "trade_levels": {
         "breakout_entry": 104.4,
-        "pullback_entry": 95.25,
+        "pullback_entry": 95.16,
         "stop_loss": 83.5,
-        "take_profit": 130.6,
-        "upside_pct": 31.7
+        "take_profit": 124.9,
+        "upside_pct": 28.4
       },
       "history_kline": [
         {
@@ -26698,16 +26698,16 @@
         },
         {
           "time": "2026-12-03",
-          "open": 97.1,
-          "high": 99.4,
-          "low": 97.0,
-          "close": 99.2,
-          "volume": 94145212.0,
-          "ma20": 95.25,
-          "ma60": 104.57,
-          "macd_dif": -1.91,
-          "macd_signal": -3.11,
-          "macd_osc": 1.21
+          "open": 100.0,
+          "high": 100.2,
+          "low": 96.75,
+          "close": 97.3,
+          "volume": 133826602.0,
+          "ma20": 95.16,
+          "ma60": 104.54,
+          "macd_dif": -2.06,
+          "macd_signal": -3.14,
+          "macd_osc": 1.09
         }
       ],
       "signal_evaluation": {
@@ -26823,7 +26823,7 @@
             "resolved_date": null,
             "resolved_price": null,
             "holding_bars": 3,
-            "return_pct": 2.37
+            "return_pct": 0.41
           }
         ]
       }
@@ -26834,54 +26834,54 @@
       "type": "etf",
       "market": "TW",
       "date": "2026-12-03",
-      "close": 223.25,
+      "close": 219.5,
       "prev_close": 219.5,
-      "change": 3.75,
-      "change_pct": 1.71,
-      "volume": 3023276.0,
-      "vol_ratio": 0.85,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "volume": 2241880.0,
+      "vol_ratio": 0.63,
       "pe_ratio": null,
       "dividend_yield": 3.75,
       "pb_ratio": null,
-      "ma5": 217.68,
-      "ma10": 210.08,
-      "ma20": 215.72,
-      "ma60": 238.62,
+      "ma5": 216.93,
+      "ma10": 209.7,
+      "ma20": 215.53,
+      "ma60": 238.55,
       "support_20": 188.2,
       "resistance_20": 239.75,
-      "kd_k": 81.3,
-      "kd_d": 67.3,
-      "rsi": 44.4,
-      "macd_dif": -5.37,
-      "macd_signal": -8.08,
-      "macd_osc": 2.71,
+      "kd_k": 77.9,
+      "kd_d": 66.2,
+      "rsi": 42.4,
+      "macd_dif": -5.67,
+      "macd_signal": -8.14,
+      "macd_osc": 2.47,
       "institutional_flows": {
         "market": "TW",
-        "foreign_net_lots": 411,
-        "trust_net_lots": 272,
-        "dealer_net_lots": 151,
-        "total_net_lots": 834,
-        "major_ratio_pct": 67.6,
-        "trend": "偏多",
-        "flow_summary": "外資與投信偏多買超，籌碼集中度提升，主力資金進駐護盤。"
+        "foreign_net_lots": -198,
+        "trust_net_lots": -135,
+        "dealer_net_lots": -90,
+        "total_net_lots": -423,
+        "major_ratio_pct": 65.0,
+        "trend": "中性",
+        "flow_summary": "三大法人多空互見，主力動向中性平衡，呈現震盪換手。"
       },
       "turnover_info": {
-        "turnover_yi": 6.7,
-        "rank": 180,
-        "share_pct": 0.07
+        "turnover_yi": 4.95,
+        "rank": 231,
+        "share_pct": 0.04
       },
       "action_plan": {
         "verdict": "拉回低接",
         "verdict_color": "indigo",
         "can_buy": true,
         "buy_status": "等拉回低接",
-        "buy_price": 215.72,
+        "buy_price": 215.53,
         "breakout_buy_price": 239.75,
-        "buy_note": "回測 215.72 元附近買進",
+        "buy_note": "回測 215.53 元附近買進",
         "sell_status": "守穩防守價續抱",
-        "take_profit_price": 293.35,
+        "take_profit_price": 282.1,
         "stop_loss_price": 188.2,
-        "sell_note": "漲至 293.35 元停利 / 跌破 188.20 元停損"
+        "sell_note": "漲至 282.10 元停利 / 跌破 188.20 元停損"
       },
       "signals": [],
       "score": 1.0,
@@ -26891,10 +26891,10 @@
       "beginner_tip": "目前處於波段震盪盤整區間。高檔壓力位在 239.75元，低檔支撐在 188.20元。",
       "trade_levels": {
         "breakout_entry": 239.75,
-        "pullback_entry": 215.72,
+        "pullback_entry": 215.53,
         "stop_loss": 188.2,
-        "take_profit": 293.35,
-        "upside_pct": 31.4
+        "take_profit": 282.1,
+        "upside_pct": 28.5
       },
       "history_kline": [
         {
@@ -27666,16 +27666,16 @@
         },
         {
           "time": "2026-12-03",
-          "open": 219.25,
-          "high": 223.8,
-          "low": 218.45,
-          "close": 223.25,
-          "volume": 3023276.0,
-          "ma20": 215.72,
-          "ma60": 238.62,
-          "macd_dif": -5.37,
-          "macd_signal": -8.08,
-          "macd_osc": 2.71
+          "open": 224.95,
+          "high": 225.5,
+          "low": 217.75,
+          "close": 219.5,
+          "volume": 2241880.0,
+          "ma20": 215.53,
+          "ma60": 238.55,
+          "macd_dif": -5.67,
+          "macd_signal": -8.14,
+          "macd_osc": 2.47
         }
       ],
       "signal_evaluation": {
@@ -27791,7 +27791,7 @@
             "resolved_date": null,
             "resolved_price": null,
             "holding_bars": 3,
-            "return_pct": 2.71
+            "return_pct": 0.99
           }
         ]
       }
@@ -27802,67 +27802,67 @@
       "type": "etf",
       "market": "TW",
       "date": "2026-12-03",
-      "close": 48.99,
+      "close": 48.02,
       "prev_close": 48.02,
-      "change": 0.97,
-      "change_pct": 2.02,
-      "volume": 21722454.0,
-      "vol_ratio": 0.52,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "volume": 41192502.0,
+      "vol_ratio": 0.99,
       "pe_ratio": null,
       "dividend_yield": 7.45,
       "pb_ratio": null,
-      "ma5": 48.23,
-      "ma10": 47.39,
-      "ma20": 49.19,
-      "ma60": 54.16,
+      "ma5": 48.03,
+      "ma10": 47.3,
+      "ma20": 49.14,
+      "ma60": 54.14,
       "support_20": 43.9,
       "resistance_20": 53.95,
-      "kd_k": 68.8,
-      "kd_d": 55.6,
-      "rsi": 41.9,
-      "macd_dif": -1.7,
-      "macd_signal": -2.0,
-      "macd_osc": 0.3,
+      "kd_k": 63.4,
+      "kd_d": 53.8,
+      "rsi": 39.6,
+      "macd_dif": -1.78,
+      "macd_signal": -2.02,
+      "macd_osc": 0.23,
       "institutional_flows": {
         "market": "TW",
-        "foreign_net_lots": 1807,
-        "trust_net_lots": 1955,
-        "dealer_net_lots": 1086,
-        "total_net_lots": 4848,
-        "major_ratio_pct": 68.0,
-        "trend": "中性",
-        "flow_summary": "三大法人多空互見，主力動向中性平衡，呈現震盪換手。"
+        "foreign_net_lots": -5709,
+        "trust_net_lots": -2472,
+        "dealer_net_lots": -1648,
+        "total_net_lots": -9829,
+        "major_ratio_pct": 65.0,
+        "trend": "偏空",
+        "flow_summary": "三大法人短線小幅調節，籌碼回檔沉澱，留意均線防守。"
       },
       "turnover_info": {
-        "turnover_yi": 10.55,
-        "rank": 149,
-        "share_pct": 0.11
+        "turnover_yi": 20.02,
+        "rank": 103,
+        "share_pct": 0.17
       },
       "action_plan": {
         "verdict": "空手觀望",
         "verdict_color": "slate",
         "can_buy": false,
         "buy_status": "暫時觀望",
-        "buy_price": 48.01,
+        "buy_price": 47.06,
         "breakout_buy_price": 53.95,
-        "buy_note": "待重新站穩月線 49.19 元再進場",
+        "buy_note": "待重新站穩月線 49.14 元再進場",
         "sell_status": "跌破 43.90 元停損出場",
-        "take_profit_price": 59.17,
+        "take_profit_price": 56.26,
         "stop_loss_price": 43.9,
-        "sell_note": "漲至 59.17 元停利 / 跌破 43.90 元停損"
+        "sell_note": "漲至 56.26 元停利 / 跌破 43.90 元停損"
       },
       "signals": [],
       "score": 1.0,
       "conf_stars": "⭐⭐",
       "conf_text": "觀望整理",
       "recommendation_reason": "技術指標平穩，處於常態波動區間",
-      "beginner_tip": "短線跌破月線整理中。建議先以觀望為主，靜待股價重新站上 49.19 元或打出支撐再考慮進場。",
+      "beginner_tip": "短線跌破月線整理中。建議先以觀望為主，靜待股價重新站上 49.14 元或打出支撐再考慮進場。",
       "trade_levels": {
         "breakout_entry": 53.95,
-        "pullback_entry": 48.01,
+        "pullback_entry": 47.06,
         "stop_loss": 43.9,
-        "take_profit": 59.17,
-        "upside_pct": 20.8
+        "take_profit": 56.26,
+        "upside_pct": 17.2
       },
       "history_kline": [
         {
@@ -28634,16 +28634,16 @@
         },
         {
           "time": "2026-12-03",
-          "open": 48.02,
-          "high": 49.21,
+          "open": 49.67,
+          "high": 49.68,
           "low": 47.93,
-          "close": 48.99,
-          "volume": 21722454.0,
-          "ma20": 49.19,
-          "ma60": 54.16,
-          "macd_dif": -1.7,
-          "macd_signal": -2.0,
-          "macd_osc": 0.3
+          "close": 48.02,
+          "volume": 41192502.0,
+          "ma20": 49.14,
+          "ma60": 54.14,
+          "macd_dif": -1.78,
+          "macd_signal": -2.02,
+          "macd_osc": 0.23
         }
       ],
       "signal_evaluation": {
@@ -28746,7 +28746,7 @@
             "resolved_date": null,
             "resolved_price": null,
             "holding_bars": 3,
-            "return_pct": -1.66
+            "return_pct": 0.35
           },
           {
             "entry_date": "2026-12-01",
@@ -28770,67 +28770,67 @@
       "type": "etf",
       "market": "TW",
       "date": "2026-12-03",
-      "close": 29.77,
+      "close": 29.54,
       "prev_close": 29.54,
-      "change": 0.23,
-      "change_pct": 0.78,
-      "volume": 30793052.0,
-      "vol_ratio": 0.77,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "volume": 45196809.0,
+      "vol_ratio": 1.13,
       "pe_ratio": null,
       "dividend_yield": 8.8,
       "pb_ratio": null,
-      "ma5": 29.68,
-      "ma10": 29.34,
-      "ma20": 30.75,
-      "ma60": 33.46,
+      "ma5": 29.63,
+      "ma10": 29.32,
+      "ma20": 30.73,
+      "ma60": 33.45,
       "support_20": 27.51,
       "resistance_20": 33.93,
-      "kd_k": 59.5,
-      "kd_d": 49.6,
-      "rsi": 35.4,
-      "macd_dif": -1.16,
+      "kd_k": 57.2,
+      "kd_d": 48.8,
+      "rsi": 34.2,
+      "macd_dif": -1.18,
       "macd_signal": -1.23,
-      "macd_osc": 0.06,
+      "macd_osc": 0.05,
       "institutional_flows": {
         "market": "TW",
-        "foreign_net_lots": 3794,
-        "trust_net_lots": 2771,
-        "dealer_net_lots": 1540,
-        "total_net_lots": 8105,
-        "major_ratio_pct": 66.2,
-        "trend": "中性",
-        "flow_summary": "三大法人多空互見，主力動向中性平衡，呈現震盪換手。"
+        "foreign_net_lots": -7150,
+        "trust_net_lots": -2712,
+        "dealer_net_lots": -1808,
+        "total_net_lots": -11670,
+        "major_ratio_pct": 65.0,
+        "trend": "偏空",
+        "flow_summary": "三大法人短線小幅調節，籌碼回檔沉澱，留意均線防守。"
       },
       "turnover_info": {
-        "turnover_yi": 9.13,
-        "rank": 159,
-        "share_pct": 0.09
+        "turnover_yi": 13.48,
+        "rank": 136,
+        "share_pct": 0.11
       },
       "action_plan": {
         "verdict": "空手觀望",
         "verdict_color": "slate",
         "can_buy": false,
         "buy_status": "暫時觀望",
-        "buy_price": 29.17,
+        "buy_price": 28.95,
         "breakout_buy_price": 33.93,
-        "buy_note": "待重新站穩月線 30.75 元再進場",
+        "buy_note": "待重新站穩月線 30.73 元再進場",
         "sell_status": "跌破 27.51 元停損出場",
-        "take_profit_price": 34.29,
+        "take_profit_price": 33.6,
         "stop_loss_price": 27.51,
-        "sell_note": "漲至 34.29 元停利 / 跌破 27.51 元停損"
+        "sell_note": "漲至 33.60 元停利 / 跌破 27.51 元停損"
       },
       "signals": [],
       "score": 1.0,
       "conf_stars": "⭐⭐",
       "conf_text": "觀望整理",
       "recommendation_reason": "技術指標平穩，處於常態波動區間",
-      "beginner_tip": "短線跌破月線整理中。建議先以觀望為主，靜待股價重新站上 30.75 元或打出支撐再考慮進場。",
+      "beginner_tip": "短線跌破月線整理中。建議先以觀望為主，靜待股價重新站上 30.73 元或打出支撐再考慮進場。",
       "trade_levels": {
         "breakout_entry": 33.93,
-        "pullback_entry": 29.17,
+        "pullback_entry": 28.95,
         "stop_loss": 27.51,
-        "take_profit": 34.29,
-        "upside_pct": 15.2
+        "take_profit": 33.6,
+        "upside_pct": 13.7
       },
       "history_kline": [
         {
@@ -29602,16 +29602,16 @@
         },
         {
           "time": "2026-12-03",
-          "open": 29.51,
-          "high": 29.89,
-          "low": 29.4,
-          "close": 29.77,
-          "volume": 30793052.0,
-          "ma20": 30.75,
-          "ma60": 33.46,
-          "macd_dif": -1.16,
+          "open": 30.47,
+          "high": 30.47,
+          "low": 29.54,
+          "close": 29.54,
+          "volume": 45196809.0,
+          "ma20": 30.73,
+          "ma60": 33.45,
+          "macd_dif": -1.18,
           "macd_signal": -1.23,
-          "macd_osc": 0.06
+          "macd_osc": 0.05
         }
       ],
       "signal_evaluation": {
@@ -29701,7 +29701,7 @@
             "resolved_date": null,
             "resolved_price": null,
             "holding_bars": 10,
-            "return_pct": 0.03
+            "return_pct": 0.81
           },
           {
             "entry_date": "2026-11-30",
@@ -29714,7 +29714,7 @@
             "resolved_date": null,
             "resolved_price": null,
             "holding_bars": 3,
-            "return_pct": 0.23
+            "return_pct": 1.01
           },
           {
             "entry_date": "2026-12-02",
@@ -29738,67 +29738,67 @@
       "type": "etf",
       "market": "TW",
       "date": "2026-12-03",
-      "close": 28.65,
+      "close": 28.63,
       "prev_close": 28.63,
-      "change": 0.02,
-      "change_pct": 0.07,
-      "volume": 139956850.0,
-      "vol_ratio": 1.19,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "volume": 200487558.0,
+      "vol_ratio": 1.71,
       "pe_ratio": null,
       "dividend_yield": 10.95,
       "pb_ratio": null,
       "ma5": 28.77,
-      "ma10": 28.47,
+      "ma10": 28.46,
       "ma20": 29.52,
-      "ma60": 31.33,
+      "ma60": 31.32,
       "support_20": 26.45,
       "resistance_20": 31.85,
-      "kd_k": 60.1,
+      "kd_k": 59.9,
       "kd_d": 52.6,
-      "rsi": 35.6,
+      "rsi": 35.5,
       "macd_dif": -0.81,
       "macd_signal": -0.83,
       "macd_osc": 0.02,
       "institutional_flows": {
         "market": "TW",
-        "foreign_net_lots": 26648,
-        "trust_net_lots": 12596,
-        "dealer_net_lots": 6998,
-        "total_net_lots": 46242,
-        "major_ratio_pct": 65.1,
-        "trend": "中性",
-        "flow_summary": "三大法人多空互見，主力動向中性平衡，呈現震盪換手。"
+        "foreign_net_lots": -47997,
+        "trust_net_lots": -12029,
+        "dealer_net_lots": -8020,
+        "total_net_lots": -68046,
+        "major_ratio_pct": 65.0,
+        "trend": "偏空",
+        "flow_summary": "三大法人短線小幅調節，籌碼回檔沉澱，留意均線防守。"
       },
       "turnover_info": {
-        "turnover_yi": 39.91,
-        "rank": 52,
-        "share_pct": 0.41
+        "turnover_yi": 57.77,
+        "rank": 49,
+        "share_pct": 0.48
       },
       "action_plan": {
         "verdict": "空手觀望",
         "verdict_color": "slate",
         "can_buy": false,
         "buy_status": "暫時觀望",
-        "buy_price": 28.08,
+        "buy_price": 28.06,
         "breakout_buy_price": 31.85,
         "buy_note": "待重新站穩月線 29.52 元再進場",
         "sell_status": "跌破 26.45 元停損出場",
-        "take_profit_price": 33.05,
+        "take_profit_price": 32.99,
         "stop_loss_price": 26.45,
-        "sell_note": "漲至 33.05 元停利 / 跌破 26.45 元停損"
+        "sell_note": "漲至 32.99 元停利 / 跌破 26.45 元停損"
       },
       "signals": [],
-      "score": 1.0,
-      "conf_stars": "⭐⭐",
-      "conf_text": "觀望整理",
-      "recommendation_reason": "技術指標平穩，處於常態波動區間",
+      "score": 2.0,
+      "conf_stars": "⭐⭐⭐",
+      "conf_text": "中等信心",
+      "recommendation_reason": "量能放大達 1.71 倍",
       "beginner_tip": "短線跌破月線整理中。建議先以觀望為主，靜待股價重新站上 29.52 元或打出支撐再考慮進場。",
       "trade_levels": {
         "breakout_entry": 31.85,
-        "pullback_entry": 28.08,
+        "pullback_entry": 28.06,
         "stop_loss": 26.45,
-        "take_profit": 33.05,
-        "upside_pct": 15.4
+        "take_profit": 32.99,
+        "upside_pct": 15.2
       },
       "history_kline": [
         {
@@ -30570,13 +30570,13 @@
         },
         {
           "time": "2026-12-03",
-          "open": 28.53,
-          "high": 28.8,
-          "low": 28.22,
-          "close": 28.65,
-          "volume": 139956850.0,
+          "open": 29.09,
+          "high": 29.24,
+          "low": 28.59,
+          "close": 28.63,
+          "volume": 200487558.0,
           "ma20": 29.52,
-          "ma60": 31.33,
+          "ma60": 31.32,
           "macd_dif": -0.81,
           "macd_signal": -0.83,
           "macd_osc": 0.02
@@ -30682,7 +30682,7 @@
             "resolved_date": null,
             "resolved_price": null,
             "holding_bars": 3,
-            "return_pct": 0.93
+            "return_pct": 1.0
           },
           {
             "entry_date": "2026-12-02",
@@ -30706,67 +30706,67 @@
       "type": "etf",
       "market": "TW",
       "date": "2026-12-03",
-      "close": 23.86,
+      "close": 23.37,
       "prev_close": 23.37,
-      "change": 0.49,
-      "change_pct": 2.1,
-      "volume": 18640182.0,
-      "vol_ratio": 0.7,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "volume": 36228976.0,
+      "vol_ratio": 1.37,
       "pe_ratio": null,
       "dividend_yield": 9.2,
       "pb_ratio": null,
-      "ma5": 23.46,
-      "ma10": 22.89,
-      "ma20": 23.73,
-      "ma60": 27.21,
+      "ma5": 23.36,
+      "ma10": 22.84,
+      "ma20": 23.7,
+      "ma60": 27.2,
       "support_20": 20.93,
       "resistance_20": 26.29,
-      "kd_k": 77.3,
-      "kd_d": 63.1,
-      "rsi": 43.0,
-      "macd_dif": -1.02,
-      "macd_signal": -1.27,
-      "macd_osc": 0.25,
+      "kd_k": 72.2,
+      "kd_d": 61.4,
+      "rsi": 40.5,
+      "macd_dif": -1.06,
+      "macd_signal": -1.28,
+      "macd_osc": 0.22,
       "institutional_flows": {
         "market": "TW",
-        "foreign_net_lots": 2088,
-        "trust_net_lots": 1678,
-        "dealer_net_lots": 932,
-        "total_net_lots": 4698,
-        "major_ratio_pct": 68.2,
-        "trend": "偏多",
-        "flow_summary": "外資與投信偏多買超，籌碼集中度提升，主力資金進駐護盤。"
+        "foreign_net_lots": -6949,
+        "trust_net_lots": -2174,
+        "dealer_net_lots": -1449,
+        "total_net_lots": -10572,
+        "major_ratio_pct": 65.0,
+        "trend": "偏空",
+        "flow_summary": "三大法人短線小幅調節，籌碼回檔沉澱，留意均線防守。"
       },
       "turnover_info": {
-        "turnover_yi": 4.42,
-        "rank": 227,
-        "share_pct": 0.05
+        "turnover_yi": 8.56,
+        "rank": 174,
+        "share_pct": 0.07
       },
       "action_plan": {
-        "verdict": "拉回低接",
-        "verdict_color": "indigo",
-        "can_buy": true,
-        "buy_status": "等拉回低接",
-        "buy_price": 23.73,
+        "verdict": "空手觀望",
+        "verdict_color": "slate",
+        "can_buy": false,
+        "buy_status": "暫時觀望",
+        "buy_price": 22.9,
         "breakout_buy_price": 26.29,
-        "buy_note": "回測 23.73 元附近買進",
-        "sell_status": "守穩防守價續抱",
-        "take_profit_price": 29.72,
+        "buy_note": "待重新站穩月線 23.70 元再進場",
+        "sell_status": "跌破 20.93 元停損出場",
+        "take_profit_price": 28.25,
         "stop_loss_price": 20.93,
-        "sell_note": "漲至 29.72 元停利 / 跌破 20.93 元停損"
+        "sell_note": "漲至 28.25 元停利 / 跌破 20.93 元停損"
       },
       "signals": [],
       "score": 1.0,
       "conf_stars": "⭐⭐",
       "conf_text": "觀望整理",
       "recommendation_reason": "技術指標平穩，處於常態波動區間",
-      "beginner_tip": "目前處於波段震盪盤整區間。高檔壓力位在 26.29元，低檔支撐在 20.93元。",
+      "beginner_tip": "短線跌破月線整理中。建議先以觀望為主，靜待股價重新站上 23.70 元或打出支撐再考慮進場。",
       "trade_levels": {
         "breakout_entry": 26.29,
-        "pullback_entry": 23.73,
+        "pullback_entry": 22.9,
         "stop_loss": 20.93,
-        "take_profit": 29.72,
-        "upside_pct": 24.6
+        "take_profit": 28.25,
+        "upside_pct": 20.9
       },
       "history_kline": [
         {
@@ -31538,29 +31538,42 @@
         },
         {
           "time": "2026-12-03",
-          "open": 23.42,
-          "high": 23.93,
-          "low": 23.42,
-          "close": 23.86,
-          "volume": 18640182.0,
-          "ma20": 23.73,
-          "ma60": 27.21,
-          "macd_dif": -1.02,
-          "macd_signal": -1.27,
-          "macd_osc": 0.25
+          "open": 24.05,
+          "high": 24.14,
+          "low": 23.26,
+          "close": 23.37,
+          "volume": 36228976.0,
+          "ma20": 23.7,
+          "ma60": 27.2,
+          "macd_dif": -1.06,
+          "macd_signal": -1.28,
+          "macd_osc": 0.22
         }
       ],
       "signal_evaluation": {
         "trade_win_rate": 50.0,
         "trade_wins": 5,
         "trade_losses": 5,
-        "trade_pending": 1,
+        "trade_pending": 0,
         "neutral_accuracy": 0.0,
         "neutral_wins": 0,
         "neutral_losses": 1,
         "neutral_pending": 1,
         "overall_accuracy": 45.5,
         "evaluated_signals": [
+          {
+            "entry_date": "2026-09-29",
+            "signal_type": "BULLISH",
+            "entry_price": 29.16,
+            "take_profit_price": 31.49,
+            "stop_loss_price": 27.7,
+            "status": "LOSS",
+            "reason": "STOP_LOSS",
+            "resolved_date": "2026-10-30",
+            "resolved_price": 27.7,
+            "holding_bars": 21,
+            "return_pct": -5.01
+          },
           {
             "entry_date": "2026-10-08",
             "signal_type": "BULLISH",
@@ -31651,19 +31664,6 @@
             "resolved_price": null,
             "holding_bars": 3,
             "return_pct": 0.0
-          },
-          {
-            "entry_date": "2026-12-03",
-            "signal_type": "BULLISH",
-            "entry_price": 23.86,
-            "take_profit_price": 25.77,
-            "stop_loss_price": 22.67,
-            "status": "PENDING",
-            "reason": "PENDING_ACTIVE",
-            "resolved_date": null,
-            "resolved_price": null,
-            "holding_bars": 0,
-            "return_pct": 0.0
           }
         ]
       }
@@ -31674,40 +31674,40 @@
       "type": "etf",
       "market": "TW",
       "date": "2026-12-03",
-      "close": 59.9,
+      "close": 59.7,
       "prev_close": 59.7,
-      "change": 0.2,
-      "change_pct": 0.34,
-      "volume": 2712136.0,
-      "vol_ratio": 0.5,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "volume": 3909681.0,
+      "vol_ratio": 0.73,
       "pe_ratio": null,
       "dividend_yield": 6.8,
       "pb_ratio": null,
-      "ma5": 59.88,
-      "ma10": 59.58,
-      "ma20": 61.06,
-      "ma60": 63.23,
+      "ma5": 59.84,
+      "ma10": 59.56,
+      "ma20": 61.05,
+      "ma60": 63.22,
       "support_20": 57.5,
       "resistance_20": 65.25,
-      "kd_k": 47.6,
-      "kd_d": 42.2,
-      "rsi": 36.0,
-      "macd_dif": -1.12,
+      "kd_k": 46.1,
+      "kd_d": 41.7,
+      "rsi": 35.1,
+      "macd_dif": -1.13,
       "macd_signal": -1.1,
-      "macd_osc": -0.02,
+      "macd_osc": -0.03,
       "institutional_flows": {
         "market": "TW",
-        "foreign_net_lots": 217,
-        "trust_net_lots": 244,
-        "dealer_net_lots": 136,
-        "total_net_lots": 597,
-        "major_ratio_pct": 65.5,
-        "trend": "中性",
-        "flow_summary": "三大法人多空互見，主力動向中性平衡，呈現震盪換手。"
+        "foreign_net_lots": -400,
+        "trust_net_lots": -235,
+        "dealer_net_lots": -156,
+        "total_net_lots": -791,
+        "major_ratio_pct": 65.0,
+        "trend": "偏空",
+        "flow_summary": "三大法人短線小幅調節，籌碼回檔沉澱，留意均線防守。"
       },
       "turnover_info": {
-        "turnover_yi": 1.62,
-        "rank": 369,
+        "turnover_yi": 2.34,
+        "rank": 326,
         "share_pct": 0.02
       },
       "action_plan": {
@@ -31715,26 +31715,26 @@
         "verdict_color": "slate",
         "can_buy": false,
         "buy_status": "暫時觀望",
-        "buy_price": 58.7,
+        "buy_price": 58.51,
         "breakout_buy_price": 65.25,
-        "buy_note": "待重新站穩月線 61.06 元再進場",
+        "buy_note": "待重新站穩月線 61.05 元再進場",
         "sell_status": "跌破 57.50 元停損出場",
-        "take_profit_price": 64.7,
+        "take_profit_price": 64.1,
         "stop_loss_price": 57.5,
-        "sell_note": "漲至 64.70 元停利 / 跌破 57.50 元停損"
+        "sell_note": "漲至 64.10 元停利 / 跌破 57.50 元停損"
       },
       "signals": [],
       "score": 1.0,
       "conf_stars": "⭐⭐",
       "conf_text": "觀望整理",
       "recommendation_reason": "技術指標平穩，處於常態波動區間",
-      "beginner_tip": "短線跌破月線整理中。建議先以觀望為主，靜待股價重新站上 61.06 元或打出支撐再考慮進場。",
+      "beginner_tip": "短線跌破月線整理中。建議先以觀望為主，靜待股價重新站上 61.05 元或打出支撐再考慮進場。",
       "trade_levels": {
         "breakout_entry": 65.25,
-        "pullback_entry": 58.7,
+        "pullback_entry": 58.51,
         "stop_loss": 57.5,
-        "take_profit": 64.7,
-        "upside_pct": 8.0
+        "take_profit": 64.1,
+        "upside_pct": 7.4
       },
       "history_kline": [
         {
@@ -32506,16 +32506,16 @@
         },
         {
           "time": "2026-12-03",
-          "open": 59.75,
-          "high": 60.0,
-          "low": 59.3,
-          "close": 59.9,
-          "volume": 2712136.0,
-          "ma20": 61.06,
-          "ma60": 63.23,
-          "macd_dif": -1.12,
+          "open": 60.3,
+          "high": 60.35,
+          "low": 59.55,
+          "close": 59.7,
+          "volume": 3909681.0,
+          "ma20": 61.05,
+          "ma60": 63.22,
+          "macd_dif": -1.13,
           "macd_signal": -1.1,
-          "macd_osc": -0.02
+          "macd_osc": -0.03
         }
       ],
       "signal_evaluation": {
@@ -32605,7 +32605,7 @@
             "resolved_date": null,
             "resolved_price": null,
             "holding_bars": 17,
-            "return_pct": 3.85
+            "return_pct": 4.17
           },
           {
             "entry_date": "2026-11-19",
@@ -32618,7 +32618,7 @@
             "resolved_date": null,
             "resolved_price": null,
             "holding_bars": 10,
-            "return_pct": 1.48
+            "return_pct": 1.81
           },
           {
             "entry_date": "2026-11-30",
@@ -32631,7 +32631,7 @@
             "resolved_date": null,
             "resolved_price": null,
             "holding_bars": 3,
-            "return_pct": 0.17
+            "return_pct": 0.5
           }
         ]
       }
@@ -32642,40 +32642,40 @@
       "type": "etf",
       "market": "TW",
       "date": "2026-12-03",
-      "close": 11.61,
+      "close": 11.48,
       "prev_close": 11.48,
-      "change": 0.13,
-      "change_pct": 1.13,
-      "volume": 9383523.0,
-      "vol_ratio": 0.95,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "volume": 9604251.0,
+      "vol_ratio": 0.97,
       "pe_ratio": null,
       "dividend_yield": 6.2,
       "pb_ratio": null,
-      "ma5": 11.51,
-      "ma10": 11.3,
+      "ma5": 11.48,
+      "ma10": 11.28,
       "ma20": 11.63,
       "ma60": 12.61,
       "support_20": 10.56,
       "resistance_20": 12.6,
-      "kd_k": 70.1,
-      "kd_d": 58.0,
-      "rsi": 41.8,
-      "macd_dif": -0.33,
-      "macd_signal": -0.39,
+      "kd_k": 66.7,
+      "kd_d": 56.9,
+      "rsi": 40.0,
+      "macd_dif": -0.34,
+      "macd_signal": -0.4,
       "macd_osc": 0.06,
       "institutional_flows": {
         "market": "TW",
-        "foreign_net_lots": 1426,
-        "trust_net_lots": 845,
-        "dealer_net_lots": 469,
-        "total_net_lots": 2740,
-        "major_ratio_pct": 66.7,
-        "trend": "中性",
-        "flow_summary": "三大法人多空互見，主力動向中性平衡，呈現震盪換手。"
+        "foreign_net_lots": -1304,
+        "trust_net_lots": -576,
+        "dealer_net_lots": -384,
+        "total_net_lots": -2264,
+        "major_ratio_pct": 65.0,
+        "trend": "偏空",
+        "flow_summary": "三大法人短線小幅調節，籌碼回檔沉澱，留意均線防守。"
       },
       "turnover_info": {
-        "turnover_yi": 1.09,
-        "rank": 452,
+        "turnover_yi": 1.12,
+        "rank": 472,
         "share_pct": 0.01
       },
       "action_plan": {
@@ -32683,13 +32683,13 @@
         "verdict_color": "slate",
         "can_buy": false,
         "buy_status": "暫時觀望",
-        "buy_price": 11.38,
+        "buy_price": 11.25,
         "breakout_buy_price": 12.6,
         "buy_note": "待重新站穩月線 11.63 元再進場",
         "sell_status": "跌破 10.56 元停損出場",
-        "take_profit_price": 13.71,
+        "take_profit_price": 13.32,
         "stop_loss_price": 10.56,
-        "sell_note": "漲至 13.71 元停利 / 跌破 10.56 元停損"
+        "sell_note": "漲至 13.32 元停利 / 跌破 10.56 元停損"
       },
       "signals": [],
       "score": 1.0,
@@ -32699,10 +32699,10 @@
       "beginner_tip": "短線跌破月線整理中。建議先以觀望為主，靜待股價重新站上 11.63 元或打出支撐再考慮進場。",
       "trade_levels": {
         "breakout_entry": 12.6,
-        "pullback_entry": 11.38,
+        "pullback_entry": 11.25,
         "stop_loss": 10.56,
-        "take_profit": 13.71,
-        "upside_pct": 18.1
+        "take_profit": 13.32,
+        "upside_pct": 16.0
       },
       "history_kline": [
         {
@@ -33474,15 +33474,15 @@
         },
         {
           "time": "2026-12-03",
-          "open": 11.47,
-          "high": 11.65,
-          "low": 11.46,
-          "close": 11.61,
-          "volume": 9383523.0,
+          "open": 11.76,
+          "high": 11.8,
+          "low": 11.45,
+          "close": 11.48,
+          "volume": 9604251.0,
           "ma20": 11.63,
           "ma60": 12.61,
-          "macd_dif": -0.33,
-          "macd_signal": -0.39,
+          "macd_dif": -0.34,
+          "macd_signal": -0.4,
           "macd_osc": 0.06
         }
       ],
@@ -33586,7 +33586,7 @@
             "resolved_date": null,
             "resolved_price": null,
             "holding_bars": 10,
-            "return_pct": -2.38
+            "return_pct": -1.23
           },
           {
             "entry_date": "2026-11-30",
@@ -33610,40 +33610,40 @@
       "type": "etf",
       "market": "TW",
       "date": "2026-12-03",
-      "close": 21.71,
+      "close": 21.69,
       "prev_close": 21.69,
-      "change": 0.02,
-      "change_pct": 0.09,
-      "volume": 2309011.0,
-      "vol_ratio": 0.73,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "volume": 3132624.0,
+      "vol_ratio": 0.99,
       "pe_ratio": null,
       "dividend_yield": 6.5,
       "pb_ratio": null,
-      "ma5": 21.84,
+      "ma5": 21.83,
       "ma10": 21.73,
       "ma20": 22.68,
       "ma60": 23.83,
       "support_20": 20.57,
       "resistance_20": 24.6,
-      "kd_k": 44.3,
-      "kd_d": 40.5,
-      "rsi": 33.8,
-      "macd_dif": -0.67,
+      "kd_k": 44.1,
+      "kd_d": 40.4,
+      "rsi": 33.6,
+      "macd_dif": -0.68,
       "macd_signal": -0.63,
       "macd_osc": -0.05,
       "institutional_flows": {
         "market": "TW",
-        "foreign_net_lots": 270,
-        "trust_net_lots": 208,
-        "dealer_net_lots": 115,
-        "total_net_lots": 593,
-        "major_ratio_pct": 65.1,
-        "trend": "中性",
-        "flow_summary": "三大法人多空互見，主力動向中性平衡，呈現震盪換手。"
+        "foreign_net_lots": -434,
+        "trust_net_lots": -188,
+        "dealer_net_lots": -125,
+        "total_net_lots": -747,
+        "major_ratio_pct": 65.0,
+        "trend": "偏空",
+        "flow_summary": "三大法人短線小幅調節，籌碼回檔沉澱，留意均線防守。"
       },
       "turnover_info": {
-        "turnover_yi": 0.5,
-        "rank": 620,
+        "turnover_yi": 0.68,
+        "rank": 579,
         "share_pct": 0.01
       },
       "action_plan": {
@@ -33651,13 +33651,13 @@
         "verdict_color": "slate",
         "can_buy": false,
         "buy_status": "暫時觀望",
-        "buy_price": 21.28,
+        "buy_price": 21.26,
         "breakout_buy_price": 24.6,
         "buy_note": "待重新站穩月線 22.68 元再進場",
         "sell_status": "跌破 20.57 元停損出場",
-        "take_profit_price": 23.99,
+        "take_profit_price": 23.93,
         "stop_loss_price": 20.57,
-        "sell_note": "漲至 23.99 元停利 / 跌破 20.57 元停損"
+        "sell_note": "漲至 23.93 元停利 / 跌破 20.57 元停損"
       },
       "signals": [],
       "score": 1.0,
@@ -33667,10 +33667,10 @@
       "beginner_tip": "短線跌破月線整理中。建議先以觀望為主，靜待股價重新站上 22.68 元或打出支撐再考慮進場。",
       "trade_levels": {
         "breakout_entry": 24.6,
-        "pullback_entry": 21.28,
+        "pullback_entry": 21.26,
         "stop_loss": 20.57,
-        "take_profit": 23.99,
-        "upside_pct": 10.5
+        "take_profit": 23.93,
+        "upside_pct": 10.3
       },
       "history_kline": [
         {
@@ -34442,14 +34442,14 @@
         },
         {
           "time": "2026-12-03",
-          "open": 21.64,
-          "high": 21.83,
-          "low": 21.44,
-          "close": 21.71,
-          "volume": 2309011.0,
+          "open": 21.97,
+          "high": 22.02,
+          "low": 21.63,
+          "close": 21.69,
+          "volume": 3132624.0,
           "ma20": 22.68,
           "ma60": 23.83,
-          "macd_dif": -0.67,
+          "macd_dif": -0.68,
           "macd_signal": -0.63,
           "macd_osc": -0.05
         }
@@ -34567,7 +34567,7 @@
             "resolved_date": null,
             "resolved_price": null,
             "holding_bars": 3,
-            "return_pct": 2.12
+            "return_pct": 2.21
           }
         ]
       }
@@ -34578,40 +34578,40 @@
       "type": "etf",
       "market": "TW",
       "date": "2026-12-03",
-      "close": 29.52,
+      "close": 29.49,
       "prev_close": 29.49,
-      "change": 0.03,
-      "change_pct": 0.1,
-      "volume": 2074000.0,
-      "vol_ratio": 0.93,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "volume": 3310089.0,
+      "vol_ratio": 1.48,
       "pe_ratio": null,
       "dividend_yield": 9.4,
       "pb_ratio": null,
-      "ma5": 29.47,
-      "ma10": 29.17,
+      "ma5": 29.46,
+      "ma10": 29.16,
       "ma20": 30.08,
       "ma60": 32.07,
       "support_20": 27.42,
       "resistance_20": 32.44,
-      "kd_k": 59.6,
-      "kd_d": 50.9,
-      "rsi": 38.0,
+      "kd_k": 59.3,
+      "kd_d": 50.8,
+      "rsi": 37.8,
       "macd_dif": -0.79,
-      "macd_signal": -0.85,
-      "macd_osc": 0.07,
+      "macd_signal": -0.86,
+      "macd_osc": 0.06,
       "institutional_flows": {
         "market": "TW",
-        "foreign_net_lots": 309,
-        "trust_net_lots": 187,
-        "dealer_net_lots": 104,
-        "total_net_lots": 600,
-        "major_ratio_pct": 65.2,
-        "trend": "中性",
-        "flow_summary": "三大法人多空互見，主力動向中性平衡，呈現震盪換手。"
+        "foreign_net_lots": -686,
+        "trust_net_lots": -199,
+        "dealer_net_lots": -132,
+        "total_net_lots": -1017,
+        "major_ratio_pct": 65.0,
+        "trend": "偏空",
+        "flow_summary": "三大法人短線小幅調節，籌碼回檔沉澱，留意均線防守。"
       },
       "turnover_info": {
-        "turnover_yi": 0.61,
-        "rank": 578,
+        "turnover_yi": 0.98,
+        "rank": 503,
         "share_pct": 0.01
       },
       "action_plan": {
@@ -34619,13 +34619,13 @@
         "verdict_color": "slate",
         "can_buy": false,
         "buy_status": "暫時觀望",
-        "buy_price": 28.93,
+        "buy_price": 28.9,
         "breakout_buy_price": 32.44,
         "buy_note": "待重新站穩月線 30.08 元再進場",
         "sell_status": "跌破 27.42 元停損出場",
-        "take_profit_price": 33.72,
+        "take_profit_price": 33.63,
         "stop_loss_price": 27.42,
-        "sell_note": "漲至 33.72 元停利 / 跌破 27.42 元停損"
+        "sell_note": "漲至 33.63 元停利 / 跌破 27.42 元停損"
       },
       "signals": [],
       "score": 1.0,
@@ -34635,10 +34635,10 @@
       "beginner_tip": "短線跌破月線整理中。建議先以觀望為主，靜待股價重新站上 30.08 元或打出支撐再考慮進場。",
       "trade_levels": {
         "breakout_entry": 32.44,
-        "pullback_entry": 28.93,
+        "pullback_entry": 28.9,
         "stop_loss": 27.42,
-        "take_profit": 33.72,
-        "upside_pct": 14.2
+        "take_profit": 33.63,
+        "upside_pct": 14.0
       },
       "history_kline": [
         {
@@ -35410,16 +35410,16 @@
         },
         {
           "time": "2026-12-03",
-          "open": 29.49,
-          "high": 29.69,
-          "low": 29.3,
-          "close": 29.52,
-          "volume": 2074000.0,
+          "open": 29.99,
+          "high": 30.06,
+          "low": 29.43,
+          "close": 29.49,
+          "volume": 3310089.0,
           "ma20": 30.08,
           "ma60": 32.07,
           "macd_dif": -0.79,
-          "macd_signal": -0.85,
-          "macd_osc": 0.07
+          "macd_signal": -0.86,
+          "macd_osc": 0.06
         }
       ],
       "signal_evaluation": {
@@ -35509,7 +35509,7 @@
             "resolved_date": null,
             "resolved_price": null,
             "holding_bars": 10,
-            "return_pct": 0.91
+            "return_pct": 1.01
           },
           {
             "entry_date": "2026-11-30",
@@ -35522,7 +35522,7 @@
             "resolved_date": null,
             "resolved_price": null,
             "holding_bars": 3,
-            "return_pct": 0.17
+            "return_pct": 0.27
           },
           {
             "entry_date": "2026-12-01",
@@ -35546,54 +35546,54 @@
       "type": "etf",
       "market": "TW",
       "date": "2026-12-03",
-      "close": 44.1,
+      "close": 42.8,
       "prev_close": 42.8,
-      "change": 1.3,
-      "change_pct": 3.04,
-      "volume": 13669120.0,
-      "vol_ratio": 0.93,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "volume": 14862832.0,
+      "vol_ratio": 1.01,
       "pe_ratio": null,
       "dividend_yield": 5.2,
       "pb_ratio": null,
-      "ma5": 42.79,
-      "ma10": 40.96,
-      "ma20": 41.63,
-      "ma60": 47.4,
+      "ma5": 42.53,
+      "ma10": 40.83,
+      "ma20": 41.57,
+      "ma60": 47.38,
       "support_20": 35.52,
       "resistance_20": 46.07,
-      "kd_k": 82.7,
-      "kd_d": 71.3,
-      "rsi": 48.6,
-      "macd_dif": -1.06,
-      "macd_signal": -1.79,
-      "macd_osc": 0.73,
+      "kd_k": 78.0,
+      "kd_d": 69.7,
+      "rsi": 45.8,
+      "macd_dif": -1.16,
+      "macd_signal": -1.81,
+      "macd_osc": 0.65,
       "institutional_flows": {
         "market": "TW",
-        "foreign_net_lots": 2034,
-        "trust_net_lots": 1230,
-        "dealer_net_lots": 683,
-        "total_net_lots": 3947,
-        "major_ratio_pct": 69.6,
-        "trend": "偏多",
-        "flow_summary": "外資與投信偏多買超，籌碼集中度提升，主力資金進駐護盤。"
+        "foreign_net_lots": -2102,
+        "trust_net_lots": -892,
+        "dealer_net_lots": -595,
+        "total_net_lots": -3589,
+        "major_ratio_pct": 65.0,
+        "trend": "中性",
+        "flow_summary": "三大法人多空互見，主力動向中性平衡，呈現震盪換手。"
       },
       "turnover_info": {
-        "turnover_yi": 5.97,
-        "rank": 192,
-        "share_pct": 0.06
+        "turnover_yi": 6.47,
+        "rank": 203,
+        "share_pct": 0.05
       },
       "action_plan": {
         "verdict": "拉回低接",
         "verdict_color": "indigo",
         "can_buy": true,
         "buy_status": "等拉回低接",
-        "buy_price": 41.63,
+        "buy_price": 41.57,
         "breakout_buy_price": 46.07,
-        "buy_note": "回測 41.63 元附近買進",
+        "buy_note": "回測 41.57 元附近買進",
         "sell_status": "守穩防守價續抱",
-        "take_profit_price": 61.26,
+        "take_profit_price": 57.36,
         "stop_loss_price": 35.52,
-        "sell_note": "漲至 61.26 元停利 / 跌破 35.52 元停損"
+        "sell_note": "漲至 57.36 元停利 / 跌破 35.52 元停損"
       },
       "signals": [],
       "score": 1.0,
@@ -35603,10 +35603,10 @@
       "beginner_tip": "目前處於波段震盪盤整區間。高檔壓力位在 46.07元，低檔支撐在 35.52元。",
       "trade_levels": {
         "breakout_entry": 46.07,
-        "pullback_entry": 41.63,
+        "pullback_entry": 41.57,
         "stop_loss": 35.52,
-        "take_profit": 61.26,
-        "upside_pct": 38.9
+        "take_profit": 57.36,
+        "upside_pct": 34.0
       },
       "history_kline": [
         {
@@ -36378,16 +36378,16 @@
         },
         {
           "time": "2026-12-03",
-          "open": 42.94,
-          "high": 44.16,
-          "low": 42.9,
-          "close": 44.1,
-          "volume": 13669120.0,
-          "ma20": 41.63,
-          "ma60": 47.4,
-          "macd_dif": -1.06,
-          "macd_signal": -1.79,
-          "macd_osc": 0.73
+          "open": 44.58,
+          "high": 44.7,
+          "low": 42.44,
+          "close": 42.8,
+          "volume": 14862832.0,
+          "ma20": 41.57,
+          "ma60": 47.38,
+          "macd_dif": -1.16,
+          "macd_signal": -1.81,
+          "macd_osc": 0.65
         }
       ],
       "signal_evaluation": {
@@ -36503,7 +36503,7 @@
             "resolved_date": null,
             "resolved_price": null,
             "holding_bars": 3,
-            "return_pct": 2.58
+            "return_pct": -0.44
           }
         ]
       }
@@ -36514,40 +36514,40 @@
       "type": "etf",
       "market": "TW",
       "date": "2026-12-03",
-      "close": 132.0,
+      "close": 130.95,
       "prev_close": 130.95,
-      "change": 1.05,
-      "change_pct": 0.8,
-      "volume": 2199432.0,
-      "vol_ratio": 1.64,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "volume": 2368094.0,
+      "vol_ratio": 1.76,
       "pe_ratio": null,
       "dividend_yield": 1.2,
       "pb_ratio": null,
-      "ma5": 130.17,
-      "ma10": 127.73,
-      "ma20": 130.19,
-      "ma60": 137.75,
+      "ma5": 129.96,
+      "ma10": 127.62,
+      "ma20": 130.13,
+      "ma60": 137.73,
       "support_20": 121.6,
       "resistance_20": 137.0,
-      "kd_k": 79.8,
-      "kd_d": 62.9,
-      "rsi": 44.7,
-      "macd_dif": -2.15,
-      "macd_signal": -2.89,
-      "macd_osc": 0.74,
+      "kd_k": 76.5,
+      "kd_d": 61.8,
+      "rsi": 42.9,
+      "macd_dif": -2.23,
+      "macd_signal": -2.9,
+      "macd_osc": 0.67,
       "institutional_flows": {
         "market": "TW",
-        "foreign_net_lots": 577,
-        "trust_net_lots": 198,
-        "dealer_net_lots": 110,
-        "total_net_lots": 885,
-        "major_ratio_pct": 66.2,
-        "trend": "偏多",
-        "flow_summary": "外資與投信偏多買超，籌碼集中度提升，主力資金進駐護盤。"
+        "foreign_net_lots": -583,
+        "trust_net_lots": -142,
+        "dealer_net_lots": -95,
+        "total_net_lots": -820,
+        "major_ratio_pct": 65.0,
+        "trend": "中性",
+        "flow_summary": "三大法人多空互見，主力動向中性平衡，呈現震盪換手。"
       },
       "turnover_info": {
-        "turnover_yi": 2.9,
-        "rank": 284,
+        "turnover_yi": 3.11,
+        "rank": 285,
         "share_pct": 0.03
       },
       "action_plan": {
@@ -36555,26 +36555,26 @@
         "verdict_color": "indigo",
         "can_buy": true,
         "buy_status": "等拉回低接",
-        "buy_price": 130.19,
+        "buy_price": 130.13,
         "breakout_buy_price": 137.0,
-        "buy_note": "回測 130.19 元附近買進",
+        "buy_note": "回測 130.13 元附近買進",
         "sell_status": "守穩防守價續抱",
-        "take_profit_price": 152.8,
+        "take_profit_price": 149.65,
         "stop_loss_price": 121.6,
-        "sell_note": "漲至 152.80 元停利 / 跌破 121.60 元停損"
+        "sell_note": "漲至 149.65 元停利 / 跌破 121.60 元停損"
       },
       "signals": [],
       "score": 2.0,
       "conf_stars": "⭐⭐⭐",
       "conf_text": "中等信心",
-      "recommendation_reason": "量能放大達 1.64 倍",
+      "recommendation_reason": "量能放大達 1.76 倍",
       "beginner_tip": "目前處於波段震盪盤整區間。高檔壓力位在 137.00元，低檔支撐在 121.60元。",
       "trade_levels": {
         "breakout_entry": 137.0,
-        "pullback_entry": 130.19,
+        "pullback_entry": 130.13,
         "stop_loss": 121.6,
-        "take_profit": 152.8,
-        "upside_pct": 15.8
+        "take_profit": 149.65,
+        "upside_pct": 14.3
       },
       "history_kline": [
         {
@@ -37346,16 +37346,16 @@
         },
         {
           "time": "2026-12-03",
-          "open": 130.95,
+          "open": 132.2,
           "high": 132.25,
-          "low": 130.75,
-          "close": 132.0,
-          "volume": 2199432.0,
-          "ma20": 130.19,
-          "ma60": 137.75,
-          "macd_dif": -2.15,
-          "macd_signal": -2.89,
-          "macd_osc": 0.74
+          "low": 130.9,
+          "close": 130.95,
+          "volume": 2368094.0,
+          "ma20": 130.13,
+          "ma60": 137.73,
+          "macd_dif": -2.23,
+          "macd_signal": -2.9,
+          "macd_osc": 0.67
         }
       ],
       "signal_evaluation": {
@@ -37445,7 +37445,7 @@
             "resolved_date": null,
             "resolved_price": null,
             "holding_bars": 10,
-            "return_pct": -0.3
+            "return_pct": 0.49
           },
           {
             "entry_date": "2026-11-30",
@@ -37471,7 +37471,7 @@
             "resolved_date": null,
             "resolved_price": null,
             "holding_bars": 1,
-            "return_pct": 0.8
+            "return_pct": 0.0
           }
         ]
       }
@@ -37515,7 +37515,7 @@
       },
       "turnover_info": {
         "turnover_yi": 1.86,
-        "rank": 344,
+        "rank": 368,
         "share_pct": 0.02
       },
       "action_plan": {
@@ -38483,7 +38483,7 @@
       },
       "turnover_info": {
         "turnover_yi": 1.26,
-        "rank": 428,
+        "rank": 453,
         "share_pct": 0.01
       },
       "action_plan": {
