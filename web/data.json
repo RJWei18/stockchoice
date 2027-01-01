@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2027-01-01 15:20:58 (UTC+8)",
+    "generated_at": "2027-01-01 23:59:00 (UTC+8)",
     "version": "1.2.0",
     "market_status": {
       "latest_tw_date": "2026-12-31",
@@ -82,7 +82,7 @@
     },
     "premarket_briefing": {
       "briefing_date": "2027-01-01",
-      "generated_at": "2027-01-01 15:20",
+      "generated_at": "2027-01-01 23:58",
       "wind_status": "保守觀望・留意支撐",
       "wind_color": "amber",
       "avg_semi_change_pct": -1.08,
@@ -229,7 +229,7 @@
     },
     "us_premarket_briefing": {
       "briefing_date": "2027-01-01",
-      "generated_at": "2027-01-01 15:20",
+      "generated_at": "2027-01-01 23:58",
       "wind_status": "回檔保守・靜待支撐",
       "wind_color": "amber",
       "avg_us_change_pct": -1.11,
@@ -390,7 +390,7 @@
     },
     "us_postmarket_summary": {
       "summary_date": "2027-01-01",
-      "generated_at": "2027-01-01 15:20",
+      "generated_at": "2027-01-01 23:58",
       "verdict": "高檔避險釋放・科技承壓回檔",
       "color": "rose",
       "summary_text": "主要指數終場拉回整理 (SPY -0.85% / QQQ -1.06%)，高估值權值出現獲利了結賣壓，短線資金轉向防禦型板塊。",
